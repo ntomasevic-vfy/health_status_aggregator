@@ -1,0 +1,152 @@
+{
+  "metadata": {
+    "schema": {
+      "account_id": {
+        "type": "string",
+        "description": "Unique identifier starting with 'ACC' followed by a random integer value (e.g., ACC101)",
+        "pattern": "^ACC[0-9]+$"
+      },
+      "project_id": {
+        "type": "string",
+        "description": "Unique project identifier starting with 'PRJ' followed by a random integer value (e.g., PRJ55)",
+        "pattern": "^PRJ[0-9]+$"
+      },
+      "predefined_health": {
+        "type": "string",
+        "description": "Health status value for the project. Possible values are 'Good', 'Warning', or 'Critical'",
+        "enum": [
+          "Good",
+          "Warning",
+          "Critical"
+        ]
+      },
+      "free_text_details": {
+        "type": "string",
+        "description": "Variable-length project description regarding the health of the project. The comment may include clear statements, ambiguous or conflicting statements, occasional typos, contradictory sentences, and sometimes incomplete sentences.",
+        "notes": "Examples: 'All systems functioning', 'progress noted but... ', 'prject issues', 'clear yet conflicting updates'."
+      }
+    }
+  },
+  "reports": [
+    {
+      "account_id": "ACC12",
+      "project_id": "PRJ33",
+      "predefined_health": "Good",
+      "free_text_details": "All functions are performing as expected. The project is on track with clear deliverables, though a minor prject typo appears here."
+    },
+    {
+      "account_id": "ACC87",
+      "project_id": "PRJ21",
+      "predefined_health": "Warning",
+      "free_text_details": "Progress is mixed: sometimes clear, other times ambiguous. Certain milestones are met while others seem incomplete."
+    },
+    {
+      "account_id": "ACC65",
+      "project_id": "PRJ58",
+      "predefined_health": "Critical",
+      "free_text_details": "Critical issues are emerging. Some improvements shine through, yet overall, the data remains conflicting and sometimes erratic."
+    },
+    {
+      "account_id": "ACC98",
+      "project_id": "PRJ12",
+      "predefined_health": "Good",
+      "free_text_details": "Smooth delivery and milestones achieved. A few sections end abruptly, leaving the report slightly unfinished."
+    },
+    {
+      "account_id": "ACC47",
+      "project_id": "PRJ90",
+      "predefined_health": "Warning",
+      "free_text_details": "Consistent performance with clear goals, but contradictory updates appear in some sections. Data is both clear and vague."
+    },
+    {
+      "account_id": "ACC55",
+      "project_id": "PRJ77",
+      "predefined_health": "Critical",
+      "free_text_details": "Overflow of errors despite set targets. prject delays and erratic progress have been noted throughout the process."
+    },
+    {
+      "account_id": "ACC23",
+      "project_id": "PRJ63",
+      "predefined_health": "Good",
+      "free_text_details": "Outstanding outputs observed; clear progress is visible. Minor ambiguous signals do not overshadow the success."
+    },
+    {
+      "account_id": "ACC34",
+      "project_id": "PRJ15",
+      "predefined_health": "Warning",
+      "free_text_details": "Visible progress but also vague data. Some numbers simply do not add up, causing overall uncertainty."
+    },
+    {
+      "account_id": "ACC76",
+      "project_id": "PRJ41",
+      "predefined_health": "Critical",
+      "free_text_details": "Immediate problems detected. Metrics appear both positive and negative, making for a confusing overall picture."
+    },
+    {
+      "account_id": "ACC82",
+      "project_id": "PRJ88",
+      "predefined_health": "Good",
+      "free_text_details": "Excellent throughput and precise execution. A minor typo ('prject') appears, but the report remains largely clear."
+    },
+    {
+      "account_id": "ACC9",
+      "project_id": "PRJ36",
+      "predefined_health": "Warning",
+      "free_text_details": "Some sections are detailed while others remain incomplete. The report displays mixed clarity with ambiguous rounding in numbers."
+    },
+    {
+      "account_id": "ACC101",
+      "project_id": "PRJ59",
+      "predefined_health": "Critical",
+      "free_text_details": "Critical condition observed with multiple system errors. Despite intermittent improvements, the outcome is largely uncertain."
+    },
+    {
+      "account_id": "ACC11",
+      "project_id": "PRJ44",
+      "predefined_health": "Good",
+      "free_text_details": "Solid performance with every milestone reached. Minor contradictory statements exist, yet the overall progress is commendable."
+    },
+    {
+      "account_id": "ACC56",
+      "project_id": "PRJ10",
+      "predefined_health": "Warning",
+      "free_text_details": "Clear in some areas but confusion reigns in others. Occasional typos and conflicting statements disrupt the otherwise steady report."
+    },
+    {
+      "account_id": "ACC37",
+      "project_id": "PRJ92",
+      "predefined_health": "Critical",
+      "free_text_details": "System failures dominate the report. Intermittent successes are quickly reversed, leaving progress highly unstable."
+    },
+    {
+      "account_id": "ACC68",
+      "project_id": "PRJ27",
+      "predefined_health": "Good",
+      "free_text_details": "Steady progress with clear standards met. Slightly conflicting data appears, but the main objectives are well documented."
+    },
+    {
+      "account_id": "ACC44",
+      "project_id": "PRJ68",
+      "predefined_health": "Warning",
+      "free_text_details": "A mix of clear gains and unexpected warnings. Some details are firmly established, while others lose focus abruptly."
+    },
+    {
+      "account_id": "ACC79",
+      "project_id": "PRJ50",
+      "predefined_health": "Critical",
+      "free_text_details": "Severe system breakdown observed. The report is contradictory—promising efforts combined with failing metrics happening concurrently."
+    },
+    {
+      "account_id": "ACC90",
+      "project_id": "PRJ34",
+      "predefined_health": "Good",
+      "free_text_details": "Consistent achievements reported with noticeable milestones reached. Occasional incomplete phrases leave minor doubts."
+    },
+    {
+      "account_id": "ACC15",
+      "project_id": "PRJ80",
+      "predefined_health": "Warning",
+      "free_text_details": "Generally good progress on key deliverables; however, certain updates are ambiguous with evident typos and partial sentences."
+    }
+  ]
+}

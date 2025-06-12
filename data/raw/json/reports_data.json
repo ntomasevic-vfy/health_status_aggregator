@@ -1,0 +1,152 @@
+{
+  "metadata": {
+    "schema": {
+      "account_id": {
+        "type": "string",
+        "description": "Unique identifier starting with 'ACC' followed by a random integer value (e.g., ACC7)",
+        "pattern": "^ACC[0-9]+$"
+      },
+      "project_id": {
+        "type": "string",
+        "description": "Unique project identifier starting with 'PRJ' followed by a random integer value (e.g., PRJ13)",
+        "pattern": "^PRJ[0-9]+$"
+      },
+      "predefined_health": {
+        "type": "string",
+        "description": "Health status value for the project",
+        "enum": [
+          "Good",
+          "Warning",
+          "Critical"
+        ]
+      },
+      "free_text_details": {
+        "type": "string",
+        "description": "Variable-length project description regarding the project health, including clear statements, ambiguous or conflicting statements, occasional typos, contradictory sentences, and sometimes incomplete sentences.",
+        "notes": "Text may include clear comments like 'The project is on track', ambiguous comments like 'Some parts are ok, others not so much', typos such as 'prject', and contradictory statements like 'Everything is both fine and concerning at the same time'."
+      }
+    }
+  },
+  "reports": [
+    {
+      "account_id": "ACC7",
+      "project_id": "PRJ13",
+      "predefined_health": "Good",
+      "free_text_details": "The project is running smoothly with all systems operational. However, some minor issues were noticed. Overall, the prject shows clear improvements."
+    },
+    {
+      "account_id": "ACC39",
+      "project_id": "PRJ27",
+      "predefined_health": "Warning",
+      "free_text_details": "Project performance is inconsistent. At times, the progress seems stellar, but then delays creep in. Not everything is clear and sometimes the data contradict itself."
+    },
+    {
+      "account_id": "ACC52",
+      "project_id": "PRJ38",
+      "predefined_health": "Critical",
+      "free_text_details": "Urgent attention needed. The project appears to be falling apart, yet some metrics suggest slight improvement. The status is both alarming and somewhat okay."
+    },
+    {
+      "account_id": "ACC25",
+      "project_id": "PRJ49",
+      "predefined_health": "Good",
+      "free_text_details": "Everything is on track. Clear milestones have been achieved, and the team is motivated. Minor system errors observed, but overall excellent results."
+    },
+    {
+      "account_id": "ACC93",
+      "project_id": "PRJ5",
+      "predefined_health": "Warning",
+      "free_text_details": "Steady progress noted; however, unclear issues persist. Some updates are impressive while others remain incomplete. Progress is good, yet parts of the system seem neglectd."
+    },
+    {
+      "account_id": "ACC61",
+      "project_id": "PRJ76",
+      "predefined_health": "Critical",
+      "free_text_details": "Critical phases encountered. Early signs of progress coexist with obvious failures. In short, it's confusing: some aspects work fine; others do not."
+    },
+    {
+      "account_id": "ACC11",
+      "project_id": "PRJ33",
+      "predefined_health": "Good",
+      "free_text_details": "Project health is robust with evident successes. The objectives are clearly met, but there is an ambiguous note regarding future scalability."
+    },
+    {
+      "account_id": "ACC84",
+      "project_id": "PRJ59",
+      "predefined_health": "Warning",
+      "free_text_details": "Mixed signals observed. It shows strong potential but also dips with intermittent errors. Some parts definitely need a rework, and sometimes, the details are missing"
+    },
+    {
+      "account_id": "ACC42",
+      "project_id": "PRJ10",
+      "predefined_health": "Critical",
+      "free_text_details": "The project is in a dire state. Although there is a claim of progress, the metrics and timely updates are not aligning. Clearly, immediate fixes are required."
+    },
+    {
+      "account_id": "ACC70",
+      "project_id": "PRJ88",
+      "predefined_health": "Good",
+      "free_text_details": "Overall system feedback is positive. Milestones are met and the results are beyond expectations. Yet, a slight note of ambiguity remains regarding long-term reliability."
+    },
+    {
+      "account_id": "ACC18",
+      "project_id": "PRJ42",
+      "predefined_health": "Warning",
+      "free_text_details": "There is undeniable progress, yet some aspects are strangely counterproductive. At one moment it's commendable; at another, it falters. Several details are merely half-stated."
+    },
+    {
+      "account_id": "ACC55",
+      "project_id": "PRJ67",
+      "predefined_health": "Critical",
+      "free_text_details": "System errors are escalating despite occasional bursts of activity. The status report is contradictory: some indicators are positive while others scream failure."
+    },
+    {
+      "account_id": "ACC80",
+      "project_id": "PRJ14",
+      "predefined_health": "Good",
+      "free_text_details": "All major systems function as intended. There are few hiccups that might be typos or oversights, but nothing severe. Clearly, the project demonstrates sound health."
+    },
+    {
+      "account_id": "ACC27",
+      "project_id": "PRJ92",
+      "predefined_health": "Warning",
+      "free_text_details": "Mixed results on current progress: clear achievements exist, yet the project's foundation seems shaky. Some comments are direct while others leave room for doubt."
+    },
+    {
+      "account_id": "ACC99",
+      "project_id": "PRJ21",
+      "predefined_health": "Critical",
+      "free_text_details": "The project's status is deteriorating. While some optimistic points were mentioned, the overall evidence points to critical issues. The report is a blend of clarity and vagueness."
+    },
+    {
+      "account_id": "ACC3",
+      "project_id": "PRJ36",
+      "predefined_health": "Good",
+      "free_text_details": "The team has delivered as promised. Achievements are praiseworthy, though a few segments remain unclarified. It is a case of being great in parts, uncertain in others."
+    },
+    {
+      "account_id": "ACC47",
+      "project_id": "PRJ84",
+      "predefined_health": "Warning",
+      "free_text_details": "Some areas show rapid progress, others lag behind. The details are intermittently conclusive and at times misleading. It starts strong... then loses momentum."
+    },
+    {
+      "account_id": "ACC66",
+      "project_id": "PRJ55",
+      "predefined_health": "Critical",
+      "free_text_details": "Urgency is evident with recurring issues and downtime. Statements about progress conflict with observed performance. Results are alarming; yet there’s talk of potential recovery."
+    },
+    {
+      "account_id": "ACC22",
+      "project_id": "PRJ66",
+      "predefined_health": "Good",
+      "free_text_details": "Project delivers impressive outcomes. The achievements point to a solid foundation, though a few typos in reporting create uncertainty. The overall picture remains very positive."
+    },
+    {
+      "account_id": "ACC88",
+      "project_id": "PRJ80",
+      "predefined_health": "Warning",
+      "free_text_details": "Ambivalent signals abound. Some updates are crystal clear and encouraging, other parts are vague and even contradictory. In some instances, the sentence stops abruptly"
+    }
+  ]
+}
