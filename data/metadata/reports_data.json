@@ -1,0 +1,37 @@
+{
+    "title": "Project Health Status Report Metadata",
+    "description": "Metadata schema for the project health status report including field types, value ranges, and format constraints.",
+    "type": "object",
+    "properties": {
+        "account_id": {
+            "description": "Account identifier for the project report. Example format: 'ACC001'.",
+            "type": "string",
+            "pattern": "^ACC[0-9]{3}$"
+        },
+        "project_id": {
+            "description": "Unique project identifier. Example format: 'PRJ001'.",
+            "type": "string",
+            "pattern": "^PRJ[0-9]{3}$"
+        },
+        "predefined_health": {
+            "description": "Predefined health status of the project. Possible values are 'Good', 'Warning', or 'Critical'.",
+            "type": "string",
+            "enum": [
+                "Good",
+                "Warning",
+                "Critical"
+            ]
+        },
+        "free_text_details": {
+            "description": "A variable-length description providing detailed information about the project health status.",
+            "type": "string"
+        }
+    },
+    "required": [
+        "account_id",
+        "project_id",
+        "predefined_health",
+        "free_text_details"
+    ],
+    "additionalProperties": false
+}

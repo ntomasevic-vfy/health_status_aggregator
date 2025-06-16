@@ -4,6 +4,7 @@ from data.generator.generate_pbi_data import GeneratePBIData
 load_dotenv()
 
 def main():
-    print("Healt satatus aggregator started")
+    generate_data = GeneratePBIData()
+    generate_data.generate_metadata()
 
 main()

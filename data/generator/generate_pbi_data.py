@@ -5,13 +5,13 @@ import time
 
 from src.agent.agent import Agent
 from utils.file_manager import FileManager
-from data.generator.data_generation_prompt import generate_reports, convert_json_to_csv, system_message
+from data.generator.data_generation_prompt import generate_metadata, generate_reports, convert_json_to_csv, system_message
 
 class GeneratePBIData:
     agent = Agent(system=system_message)
     file_manager = FileManager()
         
-    def __call__(self, num_of_reports = 1000, batch_size = 20):
+    def generate_data(self, num_of_reports = 1000, batch_size = 20):
         json_data_list = []
         csv_file_data = ""
         
@@ -36,15 +36,24 @@ class GeneratePBIData:
             except Exception as e:
                 print(f"An error occurred during data generation: {e}")
             
-        self.__save_data("json", json_data_list)
-        self.__save_data("csv", csv_file_data)
+        self.__save_data("json", file_path=self.__get_report_data_file_name(), data=json_data_list)
+        self.__save_data("csv", file_path=self.__get_report_data_file_name(), data=csv_file_data)
         
         end_time = time.time()
 
         elapsed_time = int(end_time - start_time)
         print(f"Duration: {str(datetime.timedelta(seconds=elapsed_time))}")
         
-
+    def generate_metadata(self):
+        try:
+            json_metadata_string=self.agent(message=generate_metadata("json"))
+            json_metadata=json.loads(json_metadata_string)
+                                    
+            self.__save_data("json", file_path=self.__get_metadata_file_name(), data=json_metadata)
+            
+        except Exception as e:
+            print(f"An error occurred during metadata generation: {e}")
+        
     def __generate_batches(self, num_of_reports, batch_size):
         window_sizes = []
         for i in range(num_of_reports // batch_size):
@@ -53,8 +62,8 @@ class GeneratePBIData:
             window_sizes.append(num_of_reports - sum(window_sizes))
         return window_sizes
 
-    def __save_data(self, file_type, data):
-        self.file_manager.write_data_to_file(file_type=file_type, file_path=self.__get_file_name(file_type), data=data)
+    def __save_data(self, file_type, file_path: str, data):
+        self.file_manager.write_data_to_file(file_type=file_type, file_path=file_path, data=data)
 
     def __convert_json_to_csv(self, response, include_header=True):
         translate = self.agent(message=convert_json_to_csv(data=response, include_header=include_header))
@@ -66,6 +75,10 @@ class GeneratePBIData:
         
         return response
     
-    def __get_file_name(self, file_type: str):
+    def __get_report_data_file_name(self, file_type: str, file_name = "reports_data"):
         os.makedirs(f"data/raw/{file_type}", exist_ok=True)
-        return f"data/raw/{file_type}/reports_data.{file_type}"
+        return f"data/raw/{file_type}/{file_name}.{file_type}"
+    
+    def __get_metadata_file_name(self, file_type: str = "json", file_name = "reports_data"):
+        os.makedirs("data/metadata", exist_ok=True)
+        return f"data/metadata/{file_name}.{file_type}"
