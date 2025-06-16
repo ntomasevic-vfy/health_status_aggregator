@@ -23,9 +23,13 @@ class FileManager:
                 
             f.write("]")
 
-    def write_data_to_file(self, file_path: str, data: str):
+    def write_data_to_file(self, file_type: str, file_path: str, data):
         if not data:
             return
         
-        with open(file_path, "w") as f:
-            f.write(data)
+        if file_type == "json":
+            with open(file_path, "w") as f:
+                json.dump(data, f, indent=4)
+        elif file_type == "csv":
+            with open(file_path, "w", newline='') as f:
+               f.write(data)

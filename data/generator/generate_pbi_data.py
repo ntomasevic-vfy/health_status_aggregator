@@ -1,36 +1,48 @@
+import datetime
+import json
 import os
 import time
 
 from src.agent.agent import Agent
 from utils.file_manager import FileManager
-from data.generator.data_generation_prompt import generate_reports, convert_data, system_message
+from data.generator.data_generation_prompt import generate_reports, convert_json_to_csv, system_message
 
 class GeneratePBIData:
     agent = Agent(system=system_message)
     file_manager = FileManager()
         
-    def __call__(self, file_type_list: list, num_of_reports = 1000, batch_size = 10):
+    def __call__(self, num_of_reports = 1000, batch_size = 20):
+        json_data_list = []
+        csv_file_data = ""
+        
         print("Data generation started...")
         
-        window_sizes = self.__generate_batches(num_of_reports, batch_size)
+        batch_list = self.__generate_batches(num_of_reports, batch_size)
         
         start_time = time.time()
         
-        for idx, batch in enumerate(window_sizes):
-            
-            response = self.__generate_data(file_type_list[0], batch)
-            self.__save_data(file_type_list[0], response, file_index=idx)
-            
-            for file_type in file_type_list[1:]:
-                translate = self.__translate_data(file_type_list, response, file_type)
-                self.__save_data(file_type, translate, file_index=idx)
+        for idx, batch in enumerate(batch_list):
+            try:
+                response = self.__generate_json_data(batch)
+                json_data_list += json.loads(response)
                 
-            print(f"Batch {idx + 1}/{len(window_sizes)} completed.")
+                csv_data = self.__convert_json_to_csv(response, include_header=True if idx == 0 else False)
+                csv_file_data += f"""{csv_data}\n"""
+                
+                print(f"Batch {idx + 1}/{len(batch_list)} completed.")
+            except json.JSONDecodeError as e:
+                print(f"JSON decoding error: {e}")
+                print(f"Error in response data or converting data, skipping this batch. \n Response:\n{response}\nConverted CSV:\n{csv_data}")
+            except Exception as e:
+                print(f"An error occurred during data generation: {e}")
+            
+        self.__save_data("json", json_data_list)
+        self.__save_data("csv", csv_file_data)
         
         end_time = time.time()
 
-        elapsed_time = end_time - start_time
-        print(f"Duration: {elapsed_time:.2f} seconds")
+        elapsed_time = int(end_time - start_time)
+        print(f"Duration: {str(datetime.timedelta(seconds=elapsed_time))}")
         
 
     def __generate_batches(self, num_of_reports, batch_size):
@@ -41,33 +53,19 @@ class GeneratePBIData:
             window_sizes.append(num_of_reports - sum(window_sizes))
         return window_sizes
 
-    def __save_data(self, file_type, data, file_index=0):
-        self.file_manager.write_data_to_file(self.__get_file_name(file_type, file_index), data)
+    def __save_data(self, file_type, data):
+        self.file_manager.write_data_to_file(file_type=file_type, file_path=self.__get_file_name(file_type), data=data)
 
-    def __translate_data(self, file_type_list, response, file_type):
-        translate = self.agent(
-                    message=convert_data(
-                        from_file_type=file_type_list[0],
-                        to_file_type=file_type,
-                        data=response,
-                        )
-                    )
+    def __convert_json_to_csv(self, response, include_header=True):
+        translate = self.agent(message=convert_json_to_csv(data=response, include_header=include_header))
             
         return translate
 
-    def __generate_data(self, file_type, size):
-        response = self.agent(
-                    message=generate_reports(
-                        file_type=file_type, 
-                        num_of_reports=size,
-                        )
-                    )
+    def __generate_json_data(self, size):
+        response = self.agent(message=generate_reports(num_of_reports=size))
         
         return response
     
-    def __get_file_name(self, file_type: str, file_index: int):
+    def __get_file_name(self, file_type: str):
         os.makedirs(f"data/raw/{file_type}", exist_ok=True)
-        if (file_index == 0):
-            return f"data/raw/{file_type}/reports_data.{file_type}"
-        else:
-            return f"data/raw/{file_type}/reports_data_{file_index}.{file_type}"
+        return f"data/raw/{file_type}/reports_data.{file_type}"
