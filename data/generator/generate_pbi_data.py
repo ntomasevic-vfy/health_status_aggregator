@@ -5,13 +5,13 @@ import time
 
 from src.agent.agent import Agent
 from utils.file_manager import FileManager
-from data.generator.data_generation_prompt import generate_metadata, generate_reports, convert_json_to_csv, system_message
+from data.generator.data_generation_prompt import generate_metadata, generate_reports, convert_json_to_csv, system_message, delimiter
 
 class GeneratePBIData:
     agent = Agent(system=system_message)
     file_manager = FileManager()
         
-    def generate_data(self, num_of_reports = 1000, batch_size = 20):
+    def generate_data(self, num_of_reports = 1000, batch_size = 20, output_directrory: str = None):
         json_data_list = []
         csv_file_data = ""
         
@@ -36,20 +36,22 @@ class GeneratePBIData:
             except Exception as e:
                 print(f"An error occurred during data generation: {e}")
             
-        self.__save_data("json", file_path=self.__get_report_data_file_name(), data=json_data_list)
-        self.__save_data("csv", file_path=self.__get_report_data_file_name(), data=csv_file_data)
+        self.__save_data(file_type="json", file_path=self.__get_report_data_file_name(file_type="json", output_directory=output_directrory), data=json_data_list)
+        self.__save_data(file_type="csv", file_path=self.__get_report_data_file_name(file_type="csv", output_directory=output_directrory), data=csv_file_data)
         
         end_time = time.time()
 
         elapsed_time = int(end_time - start_time)
         print(f"Duration: {str(datetime.timedelta(seconds=elapsed_time))}")
         
-    def generate_metadata(self):
+    def generate_metadata(self, file_path: str = None):
         try:
             json_metadata_string=self.agent(message=generate_metadata("json"))
             json_metadata=json.loads(json_metadata_string)
+            
+            file = self.__get_metadata_file_name() if not file_path else file_path
                                     
-            self.__save_data("json", file_path=self.__get_metadata_file_name(), data=json_metadata)
+            self.__save_data("json", file_path=file, data=json_metadata)
             
         except Exception as e:
             print(f"An error occurred during metadata generation: {e}")
@@ -71,14 +73,18 @@ class GeneratePBIData:
         return translate
 
     def __generate_json_data(self, size):
-        response = self.agent(message=generate_reports(num_of_reports=size))
+        response = self.agent(message=generate_reports.format(num_of_reports=size, delimiter=delimiter))
         
         return response
     
-    def __get_report_data_file_name(self, file_type: str, file_name = "reports_data"):
-        os.makedirs(f"data/raw/{file_type}", exist_ok=True)
-        return f"data/raw/{file_type}/{file_name}.{file_type}"
+    def __get_report_data_file_name(self, file_type: str, file_name = "reports_data", output_directory: str = None):
+        if output_directory:
+            os.makedirs(f"{output_directory}/{file_type}", exist_ok=True)
+            return f"{output_directory}/{file_type}/{file_name}.{file_type}"
+        else:
+            os.makedirs(f"data/raw/{file_type}", exist_ok=True)
+            return f"data/raw/{file_type}/{file_name}.{file_type}"
     
-    def __get_metadata_file_name(self, file_type: str = "json", file_name = "reports_data"):
+    def __get_metadata_file_name(self, file_type: str = "json", file_name = "reports_metadata"):
         os.makedirs("data/metadata", exist_ok=True)
         return f"data/metadata/{file_name}.{file_type}"

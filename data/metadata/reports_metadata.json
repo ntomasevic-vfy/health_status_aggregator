@@ -1,0 +1,27 @@
+{
+    "schema": {
+        "account_id": {
+            "type": "string",
+            "pattern": "^ACC[0-9]+$",
+            "description": "Unique identifier for an account. It must start with 'ACC' followed by one or more digits (e.g., 'ACC001', 'ACC0002', 'ACC00003')."
+        },
+        "project_id": {
+            "type": "string",
+            "pattern": "^PRJ[0-9]+$",
+            "description": "Unique project identifier. It must start with 'PRJ' followed by one or more digits (e.g., 'PRJ001', 'PRJ0002', 'PRJ00003')."
+        },
+        "predefined_health": {
+            "type": "string",
+            "enum": [
+                "Good",
+                "Warning",
+                "Critical"
+            ],
+            "description": "Predefined project health status. Allowed values are 'Good', 'Warning', or 'Critical'."
+        },
+        "free_text_details": {
+            "type": "string",
+            "description": "A variable-length textual description providing additional details about the project health status."
+        }
+    }
+}

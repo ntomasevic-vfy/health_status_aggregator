@@ -5,22 +5,21 @@ system_message = """
     You are generator of these project health reports.
     
     Report contains following parameters:
-        -   account_id: Account identifier (e.g., “ACC001”). Can be the same for multiple reports.
-        -   project_id: Unique project identifier (e.g., “PRJ001”). Multiple projects can be attached to the same account.
+        -   account_id: Account identifier (e.g., “ACC001”, “ACC0002”, “ACC00003”). Can be the same for multiple reports.
+        -   project_id: Unique project identifier (e.g., “PRJ001”, “PRJ0002”, “PRJ00003”). Multiple projects can be attached to the same account.
         -   predefined_health: Possible values are “Good,” “Warning,” or “Critical”.
         -   free_text_details: A variable-length project heath status description. 
     
     Each generated report must be unique and must not duplicate or reuse any previously generated data, values, or examples.
 """
 
-def generate_reports(num_of_reports = 100):
-    return f"""
+generate_reports = """
         Generate {num_of_reports} project health reports.
         Provide them in JSON format.
         
         Make sure that:
-        - account_id: Can be the same for multiple reports in format "ACCXXXXX" where XXXXX is integer.
-        - project_id: Unique identifier in format "PRJXXXXX" where XXXXX is integer. Each project_id must be unique and must not duplicate or reuse any previously generated data, values, or examples.
+        - account_id: Can be the same for multiple reports.
+        - project_id: Unique identifier. Each project_id must be unique and must not duplicate or reuse any previously generated data, values, or examples.
         - predefined_health: Has predefined values: "Good", "Warning", or "Critical". When generating reports, make sure that the distribution of these values is balanced but not in any order.
         - free_text_details: Variable-length project description. This parameter is exmplained in part between {delimiter} delimiters.
         
@@ -32,6 +31,12 @@ def generate_reports(num_of_reports = 100):
             Also when generating comments include contradictory statements.
             Also generate some incomplete sentences.
         {delimiter}
+        
+        Make sure to generate 10 percentage of reports:
+        - with missing account_id or project_id.
+        - with missing predefined_health or invalid values for predefined health.
+        - with missing free_text_details or empty strings.
+        - inconsistent data
     """
     
 def convert_json_to_csv(data, include_header=True):
