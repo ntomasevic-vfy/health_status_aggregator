@@ -7,7 +7,7 @@ from src.agent.agent import Agent
 from utils.file_manager import FileManager
 from data.generator.data_generation_prompt import generate_metadata, generate_reports, convert_json_to_csv, system_message, delimiter
 
-class GeneratePBIData:
+class PBIDataGenerator:
     agent = Agent(system=system_message)
     file_manager = FileManager()
         
