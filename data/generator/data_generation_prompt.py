@@ -32,7 +32,7 @@ generate_reports = """
             Also generate some incomplete sentences.
         {delimiter}
         
-        Make sure to generate 10 percentage of reports:
+        Make sure to generate 10 percentage of reports with missing eirther of these:
         - with missing account_id or project_id.
         - with missing predefined_health or invalid values for predefined health.
         - with missing free_text_details or empty strings.
