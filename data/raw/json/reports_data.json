@@ -1,1190 +1,1192 @@
 [
     {
         "account_id": "ACC001",
-        "project_id": "PRJ0001",
+        "project_id": "PRJ001",
         "predefined_health": "Good",
-        "free_text_details": "Project is in excellent shape with clear milestones achieved. Everything is on track."
-    },
-    {
-        "account_id": "ACC001",
-        "project_id": "PRJ0002",
-        "predefined_health": "Warning",
-        "free_text_details": "Performance is lagging in some areas; however, improvements are being implemented. Some tasks delayed."
+        "free_text_details": "Project performing well with steady delivery; clear documentation and impressive benchmarks despite a few minor hicups."
     },
     {
         "account_id": "ACC002",
-        "project_id": "PRJ0003",
-        "predefined_health": "Critical",
-        "free_text_details": "System failures persist and many bugs unresolved, though some fixes improved parts."
-    },
-    {
-        "account_id": "ACC002",
-        "project_id": "PRJ0004",
-        "predefined_health": "Good",
-        "free_text_details": "Everything is running as expected, though occasionally performance dips slightly. Overall robust."
-    },
-    {
-        "account_id": "ACC001",
-        "project_id": "PRJ0005",
+        "project_id": "PRJ002",
         "predefined_health": "Warning",
-        "free_text_details": "Data indicates stable trends, yet there are warnings unaccounted for and typos like 'faillure'."
+        "free_text_details": "Performance is inconsistent: at times outstanding and at other moments lagging behind, creating conflicting signals."
     },
     {
         "account_id": "ACC003",
-        "project_id": "PRJ0006",
+        "project_id": "PRJ003",
         "predefined_health": "Critical",
-        "free_text_details": "Project shows complete disarray; totally off-target, but then some parts seem to function normally."
+        "free_text_details": "System unstable. Work stops frequently and deadlines are missed. The overall progress is highly unsatisfactory."
     },
     {
-        "account_id": "ACC003",
-        "project_id": "PRJ0007",
+        "account_id": "ACC001",
+        "project_id": "PRJ004",
         "predefined_health": "Good",
-        "free_text_details": "Clearly meets all key performance indicators, status is re-assuring. Some incomplete info maybe..."
-    },
-    {
-        "account_id": "ACC004",
-        "project_id": "PRJ0008",
-        "predefined_health": "Warning",
-        "free_text_details": "Mixed signals: on one side, progress is exellent; on the other, deadlines seem uncertain due to resourcing issues."
-    },
-    {
-        "account_id": "ACC004",
-        "project_id": "PRJ0009",
-        "predefined_health": "Critical",
-        "free_text_details": "Critical errors detected that could jeopardize entire deliverable. Yet, minor functionalities seem intact."
-    },
-    {
-        "account_id": "ACC005",
-        "project_id": "PRJ0010",
-        "predefined_health": "Good",
-        "free_text_details": "Project status is robust with clear deliverables and expected performance in every aspect."
-    },
-    {
-        "account_id": "ACC005",
-        "project_id": "PRJ0011",
-        "predefined_health": "Warning",
-        "free_text_details": "Some warning signals have been noted; progress is slow and steps reported are conflicting."
+        "free_text_details": "Everything appears perfect with solid progress, though occasional delays and contradictory data leave some doubts."
     },
     {
         "account_id": "ACC002",
-        "project_id": "PRJ0012",
+        "project_id": "PRJ005",
+        "predefined_health": "Warning",
+        "free_text_details": "Multiple conflicting signals: project can show brilliance one moment and lag badly the next, making assessment challenging."
+    },
+    {
+        "account_id": "ACC004",
+        "project_id": "PRJ006",
         "predefined_health": "Critical",
-        "free_text_details": "The system stumbles repeatedly, showing both signs of major improvement and significant oversight."
+        "free_text_details": "Project risks are numerous: deadlines are missed, critical bugs are widespread and testing is incomplete."
+    },
+    {
+        "account_id": "ACC005",
+        "project_id": "PRJ007",
+        "predefined_health": "Good",
+        "free_text_details": "Consistent strong performance overall with minor unexpected errors; logs confirm reliability and adherence to benchmarks."
+    },
+    {
+        "account_id": "ACC003",
+        "project_id": "PRJ008",
+        "predefined_health": "Warning",
+        "free_text_details": "Mixed results observed; clear efficiency in sections but also contradictory outcomes that blur the overall picture."
+    },
+    {
+        "account_id": "ACC004",
+        "project_id": "PRJ009",
+        "predefined_health": "Critical",
+        "free_text_details": "Persistent errors dominate as unaddressed concerns accumulate\u2014a partial update reduced some risks, yet overall remains critical."
     },
     {
         "account_id": "ACC006",
-        "project_id": "PRJ0013",
+        "project_id": "PRJ010",
         "predefined_health": "Good",
-        "free_text_details": "Overall, consistent results have led to a period of stability though minor issues predominate sometimes."
+        "free_text_details": "Steady progress with reliable milestones. Minor typos in secondary documentation do not affect the project's overall quality."
+    },
+    {
+        "account_id": "ACC007",
+        "project_id": "PRJ011",
+        "predefined_health": "Warning",
+        "free_text_details": "Ambiguous signals: while the code generally performs well, unexpected failures arise occasionally, leaving the status debatable."
+    },
+    {
+        "account_id": "ACC005",
+        "project_id": "PRJ012",
+        "predefined_health": "Critical",
+        "free_text_details": "Complete failure in meeting deadlines\u2014the quality is substandard and the logs are confusing, with performance inconsistencies clearly noted."
     },
     {
         "account_id": "ACC006",
-        "project_id": "PRJ0014",
-        "predefined_health": "Warning",
-        "free_text_details": "Monitoring the workflow, some obvious red flags exist, but progress is moving at a measured pace."
-    },
-    {
-        "account_id": "ACC007",
-        "project_id": "PRJ0015",
-        "predefined_health": "Critical",
-        "free_text_details": "Undeniable failures across system components; contradictory reports about efficiency. Not clear what caused them."
-    },
-    {
-        "account_id": "ACC007",
-        "project_id": "PRJ0016",
+        "project_id": "PRJ013",
         "predefined_health": "Good",
-        "free_text_details": "Achieved notable milestones with good strategy; however, some stage completions were half-done."
+        "free_text_details": "The project mostly meets benchmarks reliably, though there were moments that created confusion; overall, the result is positive."
     },
     {
         "account_id": "ACC008",
-        "project_id": "PRJ0017",
         "predefined_health": "Warning",
-        "free_text_details": "Key performance indicators show moderate decline; route to recovery is not fully planned out."
-    },
-    {
-        "account_id": "ACC008",
-        "project_id": "PRJ0018",
-        "predefined_health": "Critical",
-        "free_text_details": "Option to restore may exist but underlying systemic issues persist. Situation is dire and confusing."
-    },
-    {
-        "project_id": "PRJ0019",
-        "predefined_health": "Good",
-        "free_text_details": "Project details ambiguous - lacks proper backing info; critical data missing. Possibly better?"
+        "free_text_details": "Report shows mixed signals; sometimes clear performance evidence but other times vague data. Incomplete details make it hard to judge."
     },
     {
         "account_id": "ACC009",
-        "project_id": "PRJ0020",
-        "predefined_health": "Excellent",
-        "free_text_details": "The system shows resiliency in some areas but overall appears inconsistent and unfinished."
-    },
-    {
-        "account_id": "ACC1001",
-        "project_id": "PRJ1101",
-        "predefined_health": "Good",
-        "free_text_details": "Clear and promising progress. Project delivered on time with all metrics met."
-    },
-    {
-        "account_id": "ACC1002",
-        "project_id": "PRJ1102",
-        "predefined_health": "Warning",
-        "free_text_details": "Warning: some errors detected, but overall performance remains passable; however, sometimes missing details."
-    },
-    {
-        "account_id": "ACC1001",
-        "project_id": "PRJ1103",
+        "project_id": "PRJ015",
         "predefined_health": "Critical",
-        "free_text_details": "Critical issues abound. System instability noted; however, sporadic recoveries observed."
+        "free_text_details": "Critical failure observed in several modules, though sporadic successes are noted. Inconsitent performance and unpredicited outcomes mar the progress."
     },
     {
-        "account_id": "ACC1003",
-        "project_id": "PRJ1104",
+        "account_id": "ACC010",
+        "project_id": "PRJ016",
         "predefined_health": "Good",
-        "free_text_details": "Solid achievements recorded. Work exactly as planned though occasional lags occur."
+        "free_text_details": "Evidently a robust infrastructure with reliable outcomes. Occasional grammar typos do not detract from the clear overall performance."
     },
     {
-        "account_id": "ACC1004",
-        "project_id": "PRJ1105",
+        "account_id": "ACC007",
+        "project_id": "PRJ017",
         "predefined_health": "Warning",
-        "free_text_details": "Ambiguous steps taken: progress unclear; milestones reached but delays seen. sometim es inconsistent."
+        "free_text_details": "Performance and coordination appear balanced, yet conflicts in timelines and resource allocations make future predictions murky."
     },
     {
-        "account_id": "ACC1002",
-        "project_id": "PRJ1106",
+        "account_id": "ACC009",
+        "project_id": "PRJ018",
         "predefined_health": "Critical",
-        "free_text_details": "Major breakdowns in core modules observed, yet developers report improvements. relativity unstable."
+        "free_text_details": "Recurrent malfunctions with unstable integrations; the process is riddled with errors and contradictory reports that undermine confidence."
     },
     {
-        "account_id": "ACC1003",
-        "project_id": "PRJ1107",
-        "predefined_health": "Good",
-        "free_text_details": "Project meets all goals clearly; however, still incomplete reports at times."
-    },
-    {
-        "account_id": "ACC1004",
-        "project_id": "PRJ1108",
-        "predefined_health": "Warning",
-        "free_text_details": "Minor issues spotted. Overall rating good, though inconsistencies remain... some parts not fully complete."
-    },
-    {
-        "account_id": "ACC1005",
-        "project_id": "PRJ1109",
-        "predefined_health": "Critical",
-        "free_text_details": "System failures reported with certainty, but also some clear successes. contradictory messages noted."
-    },
-    {
-        "account_id": "ACC1005",
-        "project_id": "PRJ1110",
-        "predefined_health": "Good",
-        "free_text_details": "A well-managed project: completed phases with high accuracy. Delivery is on target."
-    },
-    {
-        "account_id": "ACC1006",
-        "project_id": "PRJ1111",
-        "predefined_health": "Warning",
-        "free_text_details": "Delayed deliverables, yet some criteria successfully met; contradictory info exists."
-    },
-    {
-        "account_id": "ACC1006",
-        "project_id": "PRJ1112",
-        "predefined_health": "Critical",
-        "free_text_details": "Project shows multiple risk factors clearly, but miraculous recoveries are reported sporadically."
-    },
-    {
-        "account_id": "ACC1007",
-        "project_id": "PRJ1113",
-        "predefined_health": "Good",
-        "free_text_details": "Everything functioning: objectives met. A clear win despite latent issues."
-    },
-    {
-        "account_id": "ACC1007",
-        "project_id": "PRJ1114",
-        "predefined_health": "Warning",
-        "free_text_details": "A blend of successes and unclear failures; some tasks nearly complete, others missing clear targets."
-    },
-    {
-        "account_id": "ACC1008",
-        "project_id": "PRJ1115",
-        "predefined_health": "Critical",
-        "free_text_details": "Critical system errors are evident. Unexpectedly, some features almost perform well."
-    },
-    {
-        "project_id": "PRJ1116",
-        "predefined_health": "Warning",
-        "free_text_details": "Inconsistent outcomes; sometimes progress is remarkable, othertimes not so clear due to many untracked variables."
-    },
-    {
-        "account_id": "ACC1009",
-        "project_id": "PRJ1117",
-        "predefined_health": "Moderate",
-        "free_text_details": "Report ambiguous with unspecific mentions; overall, status remains unclear."
-    },
-    {
-        "account_id": "ACC1010",
-        "project_id": "PRJ1118",
-        "predefined_health": "Good",
-        "free_text_details": "Stable key metrics, with a clear trajectory of growth even if minor glitches occur."
-    },
-    {
-        "account_id": "ACC1010",
-        "project_id": "PRJ1119",
-        "predefined_health": "Warning",
-        "free_text_details": "Warnings appear, but also hints of recovery; however, some details left blank."
-    },
-    {
-        "account_id": "ACC1011",
-        "project_id": "PRJ1120",
-        "predefined_health": "Critical",
-        "free_text_details": "Severe setbacks encountered, while also some clear achievements noted in isolated areas."
-    },
-    {
-        "account_id": "ACC2001",
-        "project_id": "PRJ2101",
-        "predefined_health": "Good",
-        "free_text_details": "Project has excellent progress; clear milestones achieved and timely deliveries."
-    },
-    {
-        "account_id": "ACC2002",
-        "project_id": "PRJ2102",
-        "predefined_health": "Warning",
-        "free_text_details": "Progress seems okay but sometimes delays happen. Some data mismatch noticed."
-    },
-    {
-        "account_id": "ACC2001",
-        "project_id": "PRJ2103",
-        "predefined_health": "Critical",
-        "free_text_details": "Major system breakdowns observed; yet, unexpected fixes occurred. Incomplete reports."
-    },
-    {
-        "account_id": "ACC2003",
-        "project_id": "PRJ2104",
-        "predefined_health": "Good",
-        "free_text_details": "Solid performance overall with clear updates and transparent changes."
-    },
-    {
-        "account_id": "ACC2002",
-        "project_id": "PRJ2105",
-        "predefined_health": "Warning",
-        "free_text_details": "Warnings about resource shortages have been mentioned; however, some areas are running smoothly."
-    },
-    {
-        "account_id": "ACC2004",
-        "project_id": "PRJ2106",
-        "predefined_health": "Critical",
-        "free_text_details": "Crical errors detected and project milestones not met, but oddly, some deliverables appear on time."
-    },
-    {
-        "account_id": "ACC2003",
-        "project_id": "PRJ2107",
-        "predefined_health": "Good",
-        "free_text_details": "Everything seems to be working fine; project specs are fully achieved, overall clear performance."
-    },
-    {
-        "account_id": "ACC2005",
-        "project_id": "PRJ2108",
-        "predefined_health": "Warning",
-        "free_text_details": "Some clear warnings and minor discrepancies noted; progress is uneven and sometimes unclear."
-    },
-    {
-        "account_id": "ACC2006",
-        "project_id": "PRJ2109",
-        "predefined_health": "Critical",
-        "free_text_details": "Severe issues across multiple modules; system instability is evident though fixes are attempted."
-    },
-    {
-        "account_id": "ACC2005",
-        "project_id": "PRJ2110",
+        "account_id": "ACC010",
+        "project_id": "PRJ019",
         "predefined_health": "Good",
         "free_text_details": ""
     },
     {
-        "account_id": "ACC2007",
-        "project_id": "PRJ2111",
+        "account_id": "ACC008",
+        "project_id": "PRJ020",
         "predefined_health": "Warning",
-        "free_text_details": "Progress reported with mixed signals: high success in some areas, but failure in others. Typo: succees."
+        "free_text_details": "The latest update brought improvements, yet some ambiguities persist and data inputs are occasionally mismatched, leaving questions unanswered."
     },
     {
-        "account_id": "ACC2007",
-        "project_id": "PRJ2112",
-        "predefined_health": "Critical",
-        "free_text_details": "System is in a critical state due to multiple errors; however, some updates are promising."
-    },
-    {
-        "account_id": "ACC2008",
-        "project_id": "PRJ2113",
+        "account_id": "ACC101",
+        "project_id": "PRJ101",
         "predefined_health": "Good",
-        "free_text_details": "Clear metrics and performance improvements noted; everything is practically on track."
+        "free_text_details": "The project is making solid progress with clear milestones and predictable outcomes."
     },
     {
-        "account_id": "ACC2008",
-        "project_id": "PRJ2114",
+        "account_id": "ACC102",
+        "project_id": "PRJ102",
         "predefined_health": "Warning",
-        "free_text_details": "Ambiguous outcomes; deadlines are sometimes missed and sometimes achieved, making situation unclear."
+        "free_text_details": "Results are mixed; sometimes deliverables exceed expectations, though delays occur unexpectedly."
     },
     {
-        "account_id": "ACC2009",
+        "account_id": "ACC103",
+        "project_id": "PRJ103",
         "predefined_health": "Critical",
-        "free_text_details": "System critical. Major risks unassessed. Incomplete update."
+        "free_text_details": "System instability noticed - modules failing and lots of errrors despite occasional brief recoveries."
     },
     {
-        "account_id": "ACC2010",
-        "project_id": "PRJ2116",
+        "account_id": "ACC101",
+        "project_id": "PRJ104",
         "predefined_health": "Good",
-        "free_text_details": "Solid as a rock: objectives met, with confident progress; however, some timelines are vague."
+        "free_text_details": "Overall performance is strong; however, delivery schedules seem a bit off, presenting an incomplete picture"
     },
     {
-        "account_id": "ACC2010",
-        "project_id": "PRJ2117",
+        "account_id": "ACC102",
+        "project_id": "PRJ105",
         "predefined_health": "Warning",
-        "free_text_details": "Performance is oscillating between success and failure; a balance of clear achievements and missed goals."
+        "free_text_details": "Mixed signals evident: steady outputs in some phases yet conflicting results in others, leaving ambiguity."
     },
     {
-        "account_id": "ACC2011",
-        "project_id": "PRJ2118",
+        "account_id": "ACC104",
+        "project_id": "PRJ106",
         "predefined_health": "Critical",
-        "free_text_details": "Critical feedback: project underperforms but paradoxically shows improvements in some modules."
+        "free_text_details": "Multiple critical issues have emerged; regression tests failing and customer feedback points to severe bugs."
     },
     {
-        "account_id": "ACC2011",
-        "project_id": "PRJ2119",
+        "account_id": "ACC105",
+        "project_id": "PRJ107",
         "predefined_health": "Good",
-        "free_text_details": "Achieving targets reliably; key features are stable, although minor discrepancies noted."
+        "free_text_details": "Project is on track and objectives are being met with clarity, ensuring stable performance overall."
     },
     {
-        "account_id": "ACC2012",
-        "project_id": "PRJ2120",
+        "account_id": "ACC106",
+        "project_id": "PRJ108",
         "predefined_health": "Warning",
-        "free_text_details": "Mixed review: clear objectives not consistently met and some typos present in the progress report."
+        "free_text_details": "There are periods of clarity interspersed with vague data and contradictory signals that make evalution difficult."
     },
     {
-        "account_id": "ACC3001",
-        "project_id": "PRJ3101",
-        "predefined_health": "Good",
-        "free_text_details": "The project is progressing excellently with clear targets achieved and delivery on time."
-    },
-    {
-        "account_id": "ACC3002",
-        "project_id": "PRJ3102",
-        "predefined_health": "Good",
-        "free_text_details": "Progress seems steady, but occasionally the updates are a bit ambiguous and confusing."
-    },
-    {
-        "account_id": "ACC3001",
-        "project_id": "PRJ3103",
-        "predefined_health": "Good",
-        "free_text_details": "Clear milestones met yet some contradictory signals observed; sometimes on track, sometimes not."
-    },
-    {
-        "account_id": "ACC3003",
-        "project_id": "PRJ3104",
-        "predefined_health": "Warning",
-        "free_text_details": "The team has delivered consistent updates, though some aspects need extra review."
-    },
-    {
-        "account_id": "ACC3002",
-        "project_id": "PRJ3105",
-        "predefined_health": "Warning",
-        "free_text_details": "Several indicators are off; typos like 'mssing' appear, and details are conflicting at times."
-    },
-    {
-        "account_id": "ACC3004",
-        "project_id": "PRJ3106",
-        "predefined_health": "Warning",
-        "free_text_details": "Updates are partly clear - objectives met in parts, but incomplete sentences suggest more work needed"
-    },
-    {
-        "account_id": "ACC3003",
-        "project_id": "PRJ3107",
+        "account_id": "ACC107",
+        "project_id": "PRJ109",
         "predefined_health": "Critical",
-        "free_text_details": "Critical issues identified despite some clear successes; progress is steady yet the problems persist."
+        "free_text_details": "Critical failures noted consistently with errors in key components, yet some subsystems report acceptable outputs."
     },
     {
-        "account_id": "ACC3005",
-        "project_id": "PRJ3108",
+        "account_id": "ACC108",
+        "project_id": "PRJ110",
+        "predefined_health": "Good",
+        "free_text_details": "The implementation meets all benchmarks; routine tasks proceed as expected with minimal hiccups."
+    },
+    {
+        "account_id": "ACC101",
+        "project_id": "PRJ111",
+        "predefined_health": "Warning",
+        "free_text_details": "Performance is uneven: reliable in one instance but then suddenly contradicting previous measures. Confusing results."
+    },
+    {
+        "project_id": "PRJ112",
         "predefined_health": "Critical",
-        "free_text_details": "System errors and unstable performance reported, though manager claims improvement in some modules."
+        "free_text_details": "Major concerns detected; error rates spiking and coordination breaking down even as some tasks are delivered on time."
     },
     {
-        "account_id": "ACC3006",
-        "project_id": "PRJ3109",
+        "account_id": "ACC109",
+        "project_id": "PRJ113",
+        "predefined_health": "Good",
+        "free_text_details": "Steady outcomes are evident; overall process runs smooth with only a few minor typos in log reports."
+    },
+    {
+        "account_id": "ACC102",
+        "project_id": "PRJ114",
+        "predefined_health": "Warning",
+        "free_text_details": "While certain metrics indicate improvement, other performance indicators are ambiguous, leaving room for doubt."
+    },
+    {
+        "account_id": "ACC110",
+        "project_id": "PRJ115",
         "predefined_health": "Critical",
-        "free_text_details": "Major setbacks reported with clear error logs; however, intermittent recovery hints cause confusion."
+        "free_text_details": "Significant system breakdowns observed; progress has halted in key areas and critical integrations are failing."
     },
     {
-        "account_id": "ACC3005",
-        "project_id": "PRJ3110",
+        "account_id": "ACC111",
+        "project_id": "PRJ116",
+        "predefined_health": "Good",
+        "free_text_details": "Clear progress with a strong record of meeting deadlines, even though minor issues occasionally make an appearance."
+    },
+    {
+        "account_id": "ACC112",
+        "project_id": "PRJ117",
+        "predefined_health": "Warning",
+        "free_text_details": "Reports indicate both successful completions and inexplicable delays; a contradictory mix that puzzles reviewers."
+    },
+    {
+        "account_id": "ACC113",
+        "project_id": "PRJ118",
+        "predefined_health": "Critical",
+        "free_text_details": "Frequent crashes, unexpected downtime, and uncoordinated updates combine to produce a dire overall status."
+    },
+    {
+        "account_id": "ACC114",
+        "project_id": "PRJ119",
         "predefined_health": "Good",
         "free_text_details": ""
     },
     {
-        "account_id": "ACC3007",
-        "project_id": "PRJ3111",
-        "predefined_health": "Good",
-        "free_text_details": "All key targets met with clarity and consistent delivery, leaving little room for doubt."
-    },
-    {
-        "account_id": "ACC3007",
-        "project_id": "PRJ3112",
+        "account_id": "ACC115",
+        "project_id": "PRJ120",
         "predefined_health": "Warning",
-        "free_text_details": "Progress report is conflicted; some metrics are excellent while others lag behind with no clear solution."
+        "free_text_details": "Improvement seen in several modules, yet sporadic issues and unclear documentation keep the overall picture ambiguous."
     },
     {
-        "account_id": "ACC3008",
-        "project_id": "PRJ3113",
+        "account_id": "ACC201",
+        "project_id": "PRJ201",
         "predefined_health": "Good",
-        "free_text_details": "Team performance is strong with defined milestones achieved and steady improvements noted."
+        "free_text_details": "The project is exceeding expectations with timely updates and clear milestones."
     },
     {
-        "account_id": "ACC3009",
-        "project_id": "PRJ3114",
+        "account_id": "ACC202",
+        "project_id": "PRJ202",
         "predefined_health": "Warning",
-        "free_text_details": "Metrics show both successes and failures, with typos and contradictory comments making it hard to judge."
+        "free_text_details": "Some delays noted; deliverables nearly on schedule but occasional typos mar the clarity."
     },
     {
-        "project_id": "PRJ3115",
+        "account_id": "ACC203",
+        "project_id": "PRJ203",
         "predefined_health": "Critical",
-        "free_text_details": "System flagged as critical though some improvements are visible; overall, the details are vague and inconsistent."
+        "free_text_details": "Frequent breakdowns and unpredicted outcomes. Major issues observed, yet module X sometimes passes."
     },
     {
-        "account_id": "ACC3010",
-        "project_id": "PRJ3116",
+        "account_id": "ACC201",
+        "project_id": "PRJ204",
+        "predefined_health": "Good",
+        "free_text_details": "Clear progress in development with consistent benchmarks. However, the final report is incomplete."
+    },
+    {
+        "account_id": "ACC204",
+        "project_id": "PRJ205",
+        "predefined_health": "Warning",
+        "free_text_details": "Mixed outcomes observed; stability seems ok but several reports are contradictory."
+    },
+    {
+        "project_id": "PRJ206",
         "predefined_health": "Critical",
-        "free_text_details": "Clear definition of tasks achieved, but occasional incomplete notes leave uncertainty."
+        "free_text_details": "Critical errors repeatedly encountered; system failures occur, though sometimes resolved quickly."
     },
     {
-        "account_id": "ACC3010",
-        "project_id": "PRJ3117",
+        "account_id": "ACC205",
+        "project_id": "PRJ207",
+        "predefined_health": "Good",
+        "free_text_details": "Project delivers as promised with robust performance; occasional minor hiccups noted."
+    },
+    {
+        "account_id": "ACC206",
+        "project_id": "PRJ208",
         "predefined_health": "Warning",
-        "free_text_details": "Progress oscillates: on one hand, clear deliverables are met, on the other, some outputs seem rushed."
+        "free_text_details": "Unexpected delays coupled with brief periods of clarity make the project status quite ambiguous."
     },
     {
-        "account_id": "ACC3011",
-        "project_id": "PRJ3118",
+        "account_id": "ACC207",
+        "project_id": "PRJ209",
         "predefined_health": "Critical",
-        "free_text_details": "Critical issues appear consistently, with a few typos like 'prgress' that add to the confusing report."
+        "free_text_details": "Unstable infrastructure paired with conflicting data trends; several parts are failing."
     },
     {
-        "account_id": "ACC3011",
-        "project_id": "PRJ3119",
+        "account_id": "ACC202",
+        "project_id": "PRJ210",
         "predefined_health": "Good",
-        "free_text_details": "Objectives are reliably achieved; the report is clear overall, albeit with some contradictory side notes."
+        "free_text_details": "Solid progress overall; minor inconsistencies noted during testing, yet outcomes are promising."
     },
     {
-        "account_id": "ACC3012",
-        "project_id": "PRJ3120",
+        "account_id": "ACC208",
+        "project_id": "PRJ211",
+        "predefined_health": "Warning",
+        "free_text_details": "Project health is debatable; notable advances are offset by unclear milestones and contradictory signals."
+    },
+    {
+        "account_id": "ACC209",
+        "project_id": "PRJ212",
         "predefined_health": "Critical",
-        "free_text_details": "Performance review shows unexpected recoveries amid critical failures; progress is promising but details remain mixed."
+        "free_text_details": "Frequently stops working, but sometimes delivers unexpected quick fixes; performance remains inconsistent."
     },
     {
-        "account_id": "ACC4001",
-        "project_id": "PRJ3201",
+        "account_id": "ACC210",
+        "project_id": "PRJ213",
         "predefined_health": "Good",
-        "free_text_details": "The project is progressing excellently with clear targets achieved and delivery on time."
+        "free_text_details": "Excellently managed, with clear progress and timely deliverables; benchmarks are reliably met."
     },
     {
-        "account_id": "ACC4002",
-        "project_id": "PRJ3202",
+        "account_id": "ACC211",
+        "project_id": "PRJ214",
         "predefined_health": "Warning",
-        "free_text_details": "Updates are clear, yet sometimes the progress reports are ambiguous and leave room for confusion."
+        "free_text_details": "Ambiguous results: some modules show strong potential while others have unaddressed errors."
     },
     {
-        "account_id": "ACC4001",
-        "project_id": "PRJ3203",
+        "account_id": "ACC212",
+        "project_id": "PRJ215",
         "predefined_health": "Critical",
-        "free_text_details": "Clear milestones met, yet contradictory signals: steady progress one moment, then setbacks the next."
+        "free_text_details": "System is on the verge of collapse; unexpected processes sometimes pave the way for brief stability."
     },
     {
-        "account_id": "ACC4003",
-        "project_id": "PRJ3204",
+        "account_id": "ACC213",
+        "project_id": "PRJ216",
         "predefined_health": "Good",
-        "free_text_details": "All objectives are achieved with precision; however, a few details seem hastily summarized."
+        "free_text_details": "The implementation is successful though the documentation is a bit lacking\u2014output remains strong despite that."
     },
     {
-        "account_id": "ACC4002",
-        "project_id": "PRJ3205",
+        "account_id": "ACC214",
+        "project_id": "PRJ217",
         "predefined_health": "Warning",
-        "free_text_details": "Several indicators are off; typos like 'mssing' appear and details sometimes conflict with overall progress."
+        "free_text_details": "Noticed delays and unclear status reports that are both corrected and left unresolved in parts."
     },
     {
-        "account_id": "ACC4004",
-        "project_id": "PRJ3206",
-        "predefined_health": "Critical",
-        "free_text_details": "Updates are partly clear - objectives met in parts, but incomplete sentences leave the status somewhat uncertain"
-    },
-    {
-        "account_id": "ACC4003",
-        "project_id": "PRJ3207",
-        "predefined_health": "Good",
-        "free_text_details": "Team performance is solid; milestones reached though occasional contradictory remarks hint at underlying issues."
-    },
-    {
-        "account_id": "ACC4005",
-        "project_id": "PRJ3208",
-        "predefined_health": "Warning",
-        "free_text_details": "Progress appears steady with clear success in some modules, yet certain reports remain ambiguous."
-    },
-    {
-        "account_id": "ACC4006",
-        "project_id": "PRJ3209",
-        "predefined_health": "Critical",
-        "free_text_details": "Major setbacks and system errors noted, though intermittent recoveries offer a glimmer of hope despite inconsistencies."
-    },
-    {
-        "project_id": "PRJ3210",
-        "predefined_health": "Good",
-        "free_text_details": "Clear progress observed, but some updates appear incomplete compared to earlier reports."
-    },
-    {
-        "account_id": "ACC4007",
-        "project_id": "PRJ3211",
-        "predefined_health": "Warning",
-        "free_text_details": "All key targets met with clarity and consistency, yet some aspects remain open to interpretation."
-    },
-    {
-        "account_id": "ACC4007",
-        "project_id": "PRJ3212",
-        "predefined_health": "Critical",
-        "free_text_details": "Progress report shows strong achievements in parts, but multiple metrics lag behind without clear resolution."
-    },
-    {
-        "account_id": "ACC4008",
-        "project_id": "PRJ3213",
-        "predefined_health": "Good",
-        "free_text_details": "Team consistently meets milestones and achievements are clearly noted; overall performance is commendable."
-    },
-    {
-        "account_id": "ACC4008",
-        "project_id": "PRJ3214",
-        "predefined_health": "Warning",
-        "free_text_details": "Some updates contain typos and conflicting information; progress is apparent but details are muddled."
-    },
-    {
-        "account_id": "ACC4009",
-        "project_id": "PRJ3215",
-        "predefined_health": "Moderate",
-        "free_text_details": "Status is unclear; the report shows both strong and weak signals, making overall progress hard to judge."
-    },
-    {
-        "account_id": "ACC4010",
-        "project_id": "PRJ3216",
-        "predefined_health": "Good",
-        "free_text_details": "Tasks are well-defined and delivered on time, though a few notes remain incomplete."
-    },
-    {
-        "account_id": "ACC4010",
-        "project_id": "PRJ3217",
-        "predefined_health": "Warning",
-        "free_text_details": "Progress oscillates: clear deliverables are met in some phases, but outputs in other phases seem rushed."
-    },
-    {
-        "account_id": "ACC4011",
-        "project_id": "PRJ3218",
-        "predefined_health": "Critical",
-        "free_text_details": "Critical issues appear consistently; a few typos such as 'prgress' add to the overall confusing state of affairs."
-    },
-    {
-        "account_id": "ACC4011",
-        "project_id": "PRJ3219",
-        "predefined_health": "Good",
-        "free_text_details": "Objectives are reliably achieved with clear updates, though minor contradictory remarks are noted."
-    },
-    {
-        "account_id": "ACC4012",
-        "project_id": "PRJ3220",
-        "predefined_health": "Warning",
-        "free_text_details": "Performance review shows promising recoveries amid setbacks; details remain mixed and partially incomplete."
-    },
-    {
-        "account_id": "ACC5001",
-        "project_id": "PRJ4201",
-        "predefined_health": "Good",
-        "free_text_details": "Project meets all requirements; deliverables are on time and quality is high."
-    },
-    {
-        "account_id": "ACC5002",
-        "project_id": "PRJ4202",
-        "predefined_health": "Warning",
-        "free_text_details": "Some ambiguous results reported due to delay in update, though overall progress seems fair."
-    },
-    {
-        "account_id": "ACC5001",
-        "project_id": "PRJ4203",
-        "predefined_health": "Critical",
-        "free_text_details": "Major issues detected; errors in code persist despite attempts to fix. Inconsistent outputs were observed."
-    },
-    {
-        "account_id": "ACC5003",
-        "project_id": "PRJ4204",
-        "predefined_health": "Good",
-        "free_text_details": "Everything is running smoothly, with deliverables clear and objectives met, though occasional typos appear."
-    },
-    {
-        "account_id": "ACC5002",
-        "project_id": "PRJ4205",
-        "predefined_health": "Warning",
-        "free_text_details": "Project summary suggests progress, but contradictory data and half-finished analysis make it hard to determine status."
-    },
-    {
-        "account_id": "ACC5004",
-        "project_id": "PRJ4206",
-        "predefined_health": "Critical",
-        "free_text_details": "Critical failure in module A noted; however, some parts show miraculous recovery. Confusing report overall."
-    },
-    {
-        "account_id": "ACC5003",
-        "project_id": "PRJ4207",
-        "predefined_health": "Good",
-        "free_text_details": "Clear progress on new features; deadlines met commendably though some aspects are vague."
-    },
-    {
-        "account_id": "ACC5005",
-        "project_id": "PRJ4208",
-        "predefined_health": "Warning",
-        "free_text_details": "The team reports steady progress yet hints of delays cause uncertainty. Some deliverables may be incomplete."
-    },
-    {
-        "account_id": "ACC5006",
-        "project_id": "PRJ4209",
-        "predefined_health": "Critical",
-        "free_text_details": "Frequent outages and errors in deployment; project in a critical state with contradictory performance metrics."
-    },
-    {
-        "project_id": "PRJ4210",
-        "predefined_health": "Good",
-        "free_text_details": "Unexpected smooth operation but lacks detailed backup; overview is partly incomplete."
-    },
-    {
-        "account_id": "ACC5007",
-        "project_id": "PRJ4211",
-        "predefined_health": "Warning",
-        "free_text_details": "Good results on code quality, but conflicting metrics suggest caution; deadlines are nearly met."
-    },
-    {
-        "account_id": "ACC5008",
-        "project_id": "PRJ4212",
-        "predefined_health": "Critical",
-        "free_text_details": "Failure in systems reported multiple times; fixes applied are too late and effectiveness is questionable."
-    },
-    {
-        "account_id": "ACC5009",
-        "project_id": "PRJ4213",
-        "predefined_health": "Good",
-        "free_text_details": "Project exhibits advanced features with consistent performance; though documentation seems brief."
-    },
-    {
-        "account_id": "ACC5010",
-        "project_id": "PRJ4214",
-        "predefined_health": "Warning",
-        "free_text_details": "Mixed performance: on one side, rapid progress noted; on the other, chaos in planning with unclear instructions."
-    },
-    {
-        "account_id": "ACC5011",
-        "project_id": "PRJ4215",
+        "account_id": "ACC215",
+        "project_id": "PRJ218",
         "predefined_health": "Critical",
         "free_text_details": ""
     },
     {
-        "account_id": "ACC5011",
-        "project_id": "PRJ4216",
+        "account_id": "ACC203",
+        "project_id": "PRJ219",
         "predefined_health": "Good",
-        "free_text_details": "Solid execution and streamlined processes; however, some data points are missing explanation."
+        "free_text_details": "Outstanding performance with regular updates; some contradicting information appears in the logs."
     },
     {
-        "account_id": "ACC5012",
-        "project_id": "PRJ4217",
+        "account_id": "ACC216",
+        "project_id": "PRJ220",
         "predefined_health": "Warning",
-        "free_text_details": "Reported progress is good overall but with several ambiguous notes and occasional mistyped words."
+        "free_text_details": "Integrated system showing mixed signals, with sporadic errors and swift recoveries in different segments."
     },
     {
-        "account_id": "ACC5013",
-        "project_id": "PRJ4218",
+        "account_id": "ACC301",
+        "project_id": "PRJ301",
+        "predefined_health": "Good",
+        "free_text_details": "Everything is running smoothly with steady progress and clear deliverables."
+    },
+    {
+        "account_id": "ACC302",
+        "project_id": "PRJ302",
+        "predefined_health": "Warning",
+        "free_text_details": "Progress is mixed; some milestones met while other aspects remain vague and uncertain."
+    },
+    {
+        "account_id": "ACC303",
+        "project_id": "PRJ303",
         "predefined_health": "Critical",
-        "free_text_details": "Critical tasks are falling behind; despite efforts, progress is erratic and service stability is low."
+        "free_text_details": "System errors frequent; modules failing unexpected and sporadic updates make it hard to trust results."
     },
     {
-        "account_id": "ACC5013",
-        "project_id": "PRJ4219",
+        "account_id": "ACC304",
+        "project_id": "PRJ304",
         "predefined_health": "Good",
-        "free_text_details": "Deliverables are timely and performance meets goals; issues seem minor though some discrepancies are observed."
+        "free_text_details": "Working as expected with solid achievements, though minor details are not fully explained yet."
     },
     {
-        "account_id": "ACC5014",
-        "project_id": "PRJ4220",
+        "account_id": "ACC301",
+        "project_id": "PRJ305",
         "predefined_health": "Warning",
-        "free_text_details": "Feedback indicates partial successes amidst notable issues; details are mixed and some information is incomplete."
+        "free_text_details": "Some parts are on schedule but other elements appear contradictory; clarity is missing in some reports."
     },
     {
-        "account_id": "ACC7001",
-        "project_id": "PRJ7101",
-        "predefined_health": "Good",
-        "free_text_details": "Project delivered on schedule with clear objectives and measurable outcomes."
-    },
-    {
-        "account_id": "ACC7002",
-        "project_id": "PRJ7102",
-        "predefined_health": "Warning",
-        "free_text_details": "Progress is steady but updates are ambiguous at times; results are hard to gauge."
-    },
-    {
-        "account_id": "ACC7001",
-        "project_id": "PRJ7103",
+        "account_id": "ACC302",
+        "project_id": "PRJ306",
         "predefined_health": "Critical",
-        "free_text_details": "Multiple critical errors detected; system fails intermittently despite attempted fixes."
+        "free_text_details": "Incomplete data observed; tasks halted while error messages persist\u2014progress remains uncertain."
     },
     {
-        "account_id": "ACC7003",
-        "project_id": "PRJ7104",
+        "account_id": "ACC303",
+        "project_id": "PRJ307",
         "predefined_health": "Good",
-        "free_text_details": "Everything functions as expected; deliverables are met and team performance is strong."
+        "free_text_details": "Deliverables are met on time with clear results; overall performance is positive and consistent."
     },
     {
-        "account_id": "ACC7002",
-        "project_id": "PRJ7105",
+        "account_id": "ACC304",
+        "project_id": "PRJ308",
         "predefined_health": "Warning",
-        "free_text_details": "Data shows progress, however, conflicting reports and contradictory metrics muddy the picture."
+        "free_text_details": "Ambiguous updates noted; sometimes progress is visible, yet there are moments that conflict with estimates."
     },
     {
-        "account_id": "ACC7004",
-        "project_id": "PRJ7106",
+        "account_id": "ACC305",
+        "project_id": "PRJ309",
         "predefined_health": "Critical",
-        "free_text_details": "System exhibits crticall failures; some modules recover while others remain in error state."
+        "free_text_details": "There are recurrent typos in logs and system fails repeatedly, although sporadic recoveries appear."
     },
     {
-        "account_id": "ACC7003",
-        "project_id": "PRJ7107",
+        "account_id": "ACC306",
+        "project_id": "PRJ310",
         "predefined_health": "Good",
-        "free_text_details": "Milestones achieved with clear updates, though at times the report seems too brief."
+        "free_text_details": "All benchmarks are met; indicators show clear achievement and timely completion of major tasks."
     },
     {
-        "account_id": "ACC7005",
-        "project_id": "PRJ7108",
+        "account_id": "ACC307",
+        "project_id": "PRJ311",
         "predefined_health": "Warning",
-        "free_text_details": "Team shows steady progress but occasional delays and ambiguous comments raise concerns."
+        "free_text_details": "Reports provide conflicting information\u2014some metrics improved while others suddenly deteriorate without warning."
     },
     {
-        "account_id": "ACC7006",
-        "project_id": "PRJ7109",
+        "account_id": "ACC308",
+        "project_id": "PRJ312",
         "predefined_health": "Critical",
-        "free_text_details": "Frequent outages and error logs indicate that the system is in a critical state overall."
+        "free_text_details": "Major setbacks are evident in several key areas with system instabilities causing recurring failures."
     },
     {
-        "project_id": "PRJ7110",
+        "account_id": "ACC309",
+        "project_id": "PRJ313",
         "predefined_health": "Good",
-        "free_text_details": "Clear progress observed, but some updates are incomplete and leave questions unanswered."
+        "free_text_details": "The project shows consistent progress though occasionally the documentation and results do not match up."
     },
     {
-        "account_id": "ACC7007",
-        "project_id": "PRJ7111",
+        "account_id": "ACC310",
+        "project_id": "PRJ314",
         "predefined_health": "Warning",
-        "free_text_details": "Reports indicate mixed signals: objectives met yet some metrics are conflicting."
+        "free_text_details": "Some updates are clear, others are not\u2014reports stop abruptly leaving evaluations incomplete."
     },
     {
-        "account_id": "ACC7008",
-        "project_id": "PRJ7112",
+        "account_id": "ACC311",
+        "project_id": "PRJ315",
         "predefined_health": "Critical",
-        "free_text_details": "Critical issues persist despite some recovery attempts; overall system stability is questionable."
+        "free_text_details": "Frequent malfunctions and data inconsistencies; despite attempts at fixes, issues persist across modules."
     },
     {
-        "account_id": "ACC7008",
-        "project_id": "PRJ7113",
+        "project_id": "PRJ316",
         "predefined_health": "Good",
-        "free_text_details": "System performance remains solid with consistent deliveries and minimal disruptions."
+        "free_text_details": "Steady performance overall, though some parts of the report are missing proper account details."
     },
     {
-        "account_id": "ACC7009",
-        "project_id": "PRJ7114",
-        "predefined_health": "Warning",
-        "free_text_details": "Performance report conveys both clear achievements and rushed outputs; details are sometimes contradictory."
-    },
-    {
-        "account_id": "ACC7010",
-        "project_id": "PRJ7115",
+        "account_id": "ACC312",
+        "project_id": "PRJ317",
         "predefined_health": "Average",
-        "free_text_details": "Overall status is indeterminate - updates are confusing and evidence of issues is mixed."
+        "free_text_details": "Uncertain metrics observed; the status appears mixed with elements that both support and contradict progress."
     },
     {
-        "account_id": "ACC7010",
-        "project_id": "PRJ7116",
-        "predefined_health": "Good",
-        "free_text_details": ""
-    },
-    {
-        "account_id": "ACC7011",
-        "project_id": "PRJ7117",
+        "account_id": "ACC313",
+        "project_id": "PRJ318",
         "predefined_health": "Warning",
-        "free_text_details": "Clear deliverables noted in parts, yet some sections show incomplete sentences and typos."
+        "free_text_details": "Key milestones are met on schedule but occasional delays and vague feedback keep the report debatable."
     },
     {
-        "account_id": "ACC7011",
-        "project_id": "PRJ7118",
+        "account_id": "ACC314",
+        "project_id": "PRJ319",
         "predefined_health": "Critical",
-        "free_text_details": "System critical issues are flagged repeatedly; intermittent recoveries provide conflicting signals."
+        "free_text_details": "System slowdown and repeated errors are reported; progress is halted, and some indicators are unreliable."
     },
     {
-        "account_id": "ACC7012",
-        "project_id": "PRJ7119",
+        "account_id": "ACC315",
+        "project_id": "PRJ320",
         "predefined_health": "Good",
-        "free_text_details": "Milestones achieved reliably; progress appears on track with few minor discrepancies."
+        "free_text_details": "Progress is clear with most deliverables achieved, though some updates remain unfinished."
     },
     {
-        "account_id": "ACC7013",
-        "project_id": "PRJ7120",
-        "predefined_health": "Warning",
-        "free_text_details": "Performance reviews show promising trends mixed with unclear setbacks and occasional typos."
-    },
-    {
-        "account_id": "ACC8001",
-        "project_id": "PRJ8201",
+        "account_id": "ACC401",
+        "project_id": "PRJ401",
         "predefined_health": "Good",
-        "free_text_details": "Project successfully completed the initial phase with excellent performance and measurable outcomes."
+        "free_text_details": "Everything is running smoothly with steady progress and clear deliverables."
     },
     {
-        "account_id": "ACC8002",
-        "project_id": "PRJ8202",
+        "account_id": "ACC402",
+        "project_id": "PRJ402",
         "predefined_health": "Warning",
-        "free_text_details": "Progress is observable, but delays in delivery have raised some concerns and left data ambiguous."
+        "free_text_details": "Progress is mixed; some milestones met while other aspects remain vague and uncertain."
     },
     {
-        "account_id": "ACC8001",
-        "project_id": "PRJ8203",
+        "account_id": "ACC403",
+        "project_id": "PRJ403",
         "predefined_health": "Critical",
-        "free_text_details": "Major system failures detected; however, some recovery efforts work sporadically. Incomplete testing noted."
+        "free_text_details": "System errors frequent; modules failing unexpected and sporadic updates make it hard to trust results."
     },
     {
-        "account_id": "ACC8003",
-        "project_id": "PRJ8204",
+        "account_id": "ACC404",
+        "project_id": "PRJ404",
         "predefined_health": "Good",
-        "free_text_details": "Everything meets expectations; standards are maintained and objectives are clearly set."
+        "free_text_details": "Working as expected with solid achievements, though minor details are not fully explained yet."
     },
     {
-        "account_id": "ACC8002",
-        "project_id": "PRJ8205",
+        "account_id": "ACC405",
+        "project_id": "PRJ405",
         "predefined_health": "Warning",
-        "free_text_details": "Reports show mixed outcomes \u2013 clear targets achieved, yet some results are ambiguous and contradictory."
+        "free_text_details": "Some parts are on schedule but other elements appear contradictory; clarity is missing in some reports."
     },
     {
-        "account_id": "ACC8004",
-        "project_id": "PRJ8206",
+        "account_id": "ACC406",
+        "project_id": "PRJ406",
         "predefined_health": "Critical",
-        "free_text_details": "Unexpected outages observed; some modules perform well but others crash repeatedly, leaving things murky."
+        "free_text_details": "Incomplete data observed; tasks halted while error messages persist\u2014progress remains uncertain."
     },
     {
-        "account_id": "ACC8003",
-        "project_id": "PRJ8207",
+        "account_id": "ACC407",
+        "project_id": "PRJ407",
         "predefined_health": "Good",
-        "free_text_details": "Steady progress with clear updates; objectives are met despite minor glitches and occasional delays."
+        "free_text_details": "Deliverables are met on time with clear results; overall performance is positive and consistent."
     },
     {
-        "account_id": "ACC8005",
-        "project_id": "PRJ8208",
+        "account_id": "ACC408",
+        "project_id": "PRJ408",
         "predefined_health": "Warning",
-        "free_text_details": "Warning: project details are inconsistent; performance appears average though some claims seem exaggerated."
+        "free_text_details": "Ambiguous updates noted; sometimes progress is visible, yet there are moments that conflict with estimates."
     },
     {
-        "account_id": "ACC8006",
-        "project_id": "PRJ8209",
+        "account_id": "ACC409",
+        "project_id": "PRJ409",
         "predefined_health": "Critical",
-        "free_text_details": "Multiple faults and errors found; results are contradictory and testing remains incomplete."
+        "free_text_details": "Frequent errors occur\u2014system behaves erratically: working fine at times but failing unexpectedly."
     },
     {
-        "project_id": "PRJ8210",
+        "project_id": "PRJ410",
         "predefined_health": "Good",
-        "free_text_details": "Figures are solid; clear progress observed though unexpected omissions in data remain."
+        "free_text_details": "Solid performance reported even though account details are missing."
     },
     {
-        "account_id": "ACC8007",
-        "project_id": "PRJ8211",
+        "account_id": "ACC411",
+        "project_id": "PRJ411",
         "predefined_health": "Warning",
-        "free_text_details": "Nearly complete report but some performance metrics are described too vaguely, creating uncertainty."
+        "free_text_details": "Clear updates provided but occasional delays are noted, creating some conflicting reports."
     },
     {
-        "account_id": "ACC8008",
-        "project_id": "PRJ8212",
-        "free_text_details": "Clear targets achieved and milestones met; even though some bugs persist, overall progress is steady."
-    },
-    {
-        "account_id": "ACC8009",
-        "project_id": "PRJ8213",
-        "predefined_health": "Good",
-        "free_text_details": "Project is on track with deliverables; however, occasional misreports (typo: 'delievered') detract from clarity."
-    },
-    {
-        "account_id": "ACC8010",
-        "project_id": "PRJ8214",
-        "predefined_health": "Warning",
-        "free_text_details": "Results show progress but contradictory notes make evaluation difficult and sometimes leave things unfinished."
-    },
-    {
-        "account_id": "ACC8009",
-        "project_id": "PRJ8215",
+        "account_id": "ACC412",
+        "project_id": "PRJ412",
         "predefined_health": "Critical",
-        "free_text_details": "Significant failures noted; performance metrics are erratic and some data seem inconsistent."
+        "free_text_details": "System is off; typos everywhere and the progress seems to stutter unexpectedly."
     },
     {
-        "account_id": "ACC8011",
-        "project_id": "PRJ8216",
+        "account_id": "ACC413",
+        "project_id": "PRJ413",
         "predefined_health": "Good",
-        "free_text_details": "Milestones reached with precision; the project is functioning as expected with clear deliverables."
+        "free_text_details": "Everything looks promising yet contradictory signals emerge sometimes reducing clarity."
     },
     {
-        "account_id": "ACC8012",
-        "project_id": "PRJ8217",
+        "account_id": "ACC414",
+        "project_id": "PRJ414",
         "predefined_health": "Warning",
-        "free_text_details": "Some updates are clear while others are vague; inconsistencies appear amid steady work progress."
+        "free_text_details": "Performance shows both improvements and sudden drops, unclear reasons present in the report."
     },
     {
-        "account_id": "ACC8012",
-        "project_id": "PRJ8218",
+        "account_id": "ACC415",
+        "project_id": "PRJ415",
         "predefined_health": "Critical",
-        "free_text_details": "Critical issues persist with repeated errors despite corrections; overall reliability is in question."
+        "free_text_details": "Major failures observed; unpredictable outcomes with mixed reliability raise concerns."
     },
     {
-        "account_id": "ACC8013",
-        "project_id": "PRJ8219",
+        "account_id": "ACC416",
+        "project_id": "PRJ416",
+        "predefined_health": "Excellent",
+        "free_text_details": "This record has an invalid health status despite decent progress."
+    },
+    {
+        "account_id": "ACC417",
+        "project_id": "PRJ417",
         "predefined_health": "Good",
-        "free_text_details": "Objective met fully with no major flaws detected; overall results are promising and on target."
+        "free_text_details": "Consistent progress reported with minor typos and occasional errors that do not affect overall results."
     },
     {
-        "account_id": "ACC8014",
-        "project_id": "PRJ8220",
+        "account_id": "ACC418",
+        "project_id": "PRJ418",
         "predefined_health": "Warning",
-        "free_text_details": "Results are mixed; improvements are evident but reports occasionally miss details and contain typos."
+        "free_text_details": "Updates are provided albeit with some mild inconsistencies noted during evaluation."
     },
     {
-        "account_id": "ACC9001",
-        "project_id": "PRJ9301",
-        "predefined_health": "Good",
-        "free_text_details": "Project completed its initial phase with clear, measurable outcomes and expert execution."
-    },
-    {
-        "account_id": "ACC9002",
-        "project_id": "PRJ9302",
-        "predefined_health": "Warning",
-        "free_text_details": "Progress is steady yet updates sometimes appear ambiguous; delivery timelines are a bit fuzzy."
-    },
-    {
-        "account_id": "ACC9001",
-        "project_id": "PRJ9303",
+        "account_id": "ACC419",
+        "project_id": "PRJ419",
         "predefined_health": "Critical",
-        "free_text_details": "Multiple critical errors detected; system failures occur intermittently and recovery is uncertain."
+        "free_text_details": "Stalling and then sudden advances; the report remains contradictory in several sections."
     },
     {
-        "account_id": "ACC9003",
-        "project_id": "PRJ9304",
+        "account_id": "ACC420",
+        "project_id": "PRJ420",
         "predefined_health": "Good",
-        "free_text_details": "All deliverables met expectations; team performance is excellent and objectives were clearly set."
+        "free_text_details": "Solid infrastructure with clear outcomes, though some parts are ambiguous and need further explanation."
     },
     {
-        "account_id": "ACC9002",
-        "project_id": "PRJ9305",
+        "account_id": "ACC501",
+        "project_id": "PRJ501",
+        "predefined_health": "Good",
+        "free_text_details": "Everything is going as planned with strong performance and timely updates."
+    },
+    {
+        "account_id": "ACC502",
+        "project_id": "PRJ502",
         "predefined_health": "Warning",
-        "free_text_details": "Reports show progress; however, contradictory metrics and occasional typos cloud the overall view."
+        "free_text_details": "Some delays noted; schedule shifting unexpectedly and outcomes unclear."
     },
     {
-        "account_id": "ACC9004",
-        "project_id": "PRJ9306",
+        "account_id": "ACC503",
+        "project_id": "PRJ503",
         "predefined_health": "Critical",
-        "free_text_details": "System is experiencing repeated failures; some modules recover briefly while others remain unresponsive."
+        "free_text_details": "Frequent system failures observed; critical errors and performance issues persist."
     },
     {
-        "account_id": "ACC9003",
-        "project_id": "PRJ9307",
+        "account_id": "ACC501",
+        "project_id": "PRJ504",
         "predefined_health": "Good",
-        "free_text_details": "Steady progress noted with clear updates, although some parts of the report are somewhat incomplete."
+        "free_text_details": "Steady performance with minor typos but overall reliable and well executed."
     },
     {
-        "account_id": "ACC9005",
-        "project_id": "PRJ9308",
+        "account_id": "ACC502",
+        "project_id": "PRJ505",
         "predefined_health": "Warning",
-        "free_text_details": "Team performance is average; progress details are inconsistent and some statements conflict."
+        "free_text_details": "Delivery on time but metrics sometimes contradict each other; details are ambiguous."
     },
     {
-        "account_id": "ACC9006",
-        "project_id": "PRJ9309",
+        "project_id": "PRJ506",
         "predefined_health": "Critical",
-        "free_text_details": "Multiple faults and errors have been logged; testing remains incomplete and outputs are contradictory."
+        "free_text_details": "Critical alert: unexpected shutdowns occur, though repairs are attempted sporadically."
     },
     {
-        "project_id": "PRJ9310",
+        "account_id": "ACC503",
+        "project_id": "PRJ507",
         "predefined_health": "Good",
-        "free_text_details": "Clear performance trends observed, but some data omissions leave questions unanswered."
+        "free_text_details": "Smooth operation observed in most modules; some parts are incomplete."
     },
     {
-        "account_id": "ACC9007",
-        "project_id": "PRJ9311",
+        "account_id": "ACC504",
+        "project_id": "PRJ508",
         "predefined_health": "Warning",
-        "free_text_details": "Metrics indicate progress with mixed signals; objectives are met but some aspects are vague."
+        "free_text_details": "Performance is uncertain; progress clear in some areas but issues remain in others."
     },
     {
-        "account_id": "ACC9008",
-        "project_id": "PRJ9312",
+        "account_id": "ACC505",
+        "project_id": "PRJ509",
         "predefined_health": "Critical",
-        "free_text_details": "System instability persists despite efforts to fix errors; progress is erratic and data quality is low."
+        "free_text_details": "Severe issues persist; frequent repairs attempted but system remains unstable."
     },
     {
-        "account_id": "ACC9007",
-        "project_id": "PRJ9313",
+        "account_id": "ACC506",
+        "project_id": "PRJ510",
         "predefined_health": "Good",
-        "free_text_details": "Every milestone has been clearly achieved; documentation is brief though outcomes remain robust."
+        "free_text_details": "Solid performance with periodic incidents; most functionalities are on target."
     },
     {
-        "account_id": "ACC9009",
-        "project_id": "PRJ9314",
-        "predefined_health": "Bad",
-        "free_text_details": "Progress seems to be on track, but there are numerous reporting errors and some details are missing."
-    },
-    {
-        "account_id": "ACC9010",
-        "project_id": "PRJ9315",
+        "account_id": "ACC507",
+        "project_id": "PRJ511",
         "predefined_health": "Warning",
-        "free_text_details": "There is noticeable progress, yet contradictory notes and sporadic delays make the status unclear."
+        "free_text_details": "Mixed signals noted: some phases show strong progress, others lag behind unexpectedly."
     },
     {
-        "account_id": "ACC9010",
-        "project_id": "PRJ9316",
+        "account_id": "ACC508",
+        "project_id": "PRJ512",
         "predefined_health": "Critical",
-        "free_text_details": "Critical failures are recurring; despite attempts to address issues, system reliability remains low."
+        "free_text_details": "Major setbacks in integration; recurring failures and inconsistent updates observed throughout."
     },
     {
-        "account_id": "ACC9011",
-        "project_id": "PRJ9317",
+        "account_id": "ACC509",
+        "project_id": "PRJ513",
         "predefined_health": "Good",
-        "free_text_details": "Objectives are met with precision and performance is consistently strong across all metrics."
+        "free_text_details": "Ahead of schedule with clear results and unambiguous performance indicators."
     },
     {
-        "account_id": "ACC9011",
-        "project_id": "PRJ9318",
+        "account_id": "ACC510",
+        "project_id": "PRJ514",
         "predefined_health": "Warning",
-        "free_text_details": "Progress reviews show promising updates, though several sections are ambiguous with occasional typos."
+        "free_text_details": "Updates are inconsistent; improvements noted yet contradicted by delays and omissions."
     },
     {
-        "account_id": "ACC9012",
-        "project_id": "PRJ9319",
+        "account_id": "ACC511",
+        "project_id": "PRJ515",
         "predefined_health": "Critical",
-        "free_text_details": "System errors and performance anomalies persist; mixed signals make the overall status unstable."
+        "free_text_details": "Major system errors detected; reliability under significant stress is questionable."
     },
     {
-        "account_id": "ACC9012",
-        "project_id": "PRJ9320",
-        "predefined_health": "Good",
-        "free_text_details": "All deliverables are on target with high-quality outcomes; progress is smooth with only minor issues."
-    },
-    {
-        "account_id": "ACC9501",
-        "project_id": "PRJ9401",
-        "predefined_health": "Good",
-        "free_text_details": "Project has exceeded expectations with clear milestones achieved and on time delivery."
-    },
-    {
-        "account_id": "ACC9502",
-        "project_id": "PRJ9402",
-        "predefined_health": "Warning",
-        "free_text_details": "Delivery is robust but some delays are observed; overall performance remains stable."
-    },
-    {
-        "account_id": "ACC9503",
-        "project_id": "PRJ9403",
-        "predefined_health": "Critical",
-        "free_text_details": "Critical issues plague the system, yet some modules show promise, results vary."
-    },
-    {
-        "account_id": "ACC9501",
-        "project_id": "PRJ9404",
-        "predefined_health": "Good",
-        "free_text_details": "The team met all targets; execution was flawless though reports seem incomplete sometimes."
-    },
-    {
-        "account_id": "ACC9502",
-        "project_id": "PRJ9405",
-        "predefined_health": "Warning",
-        "free_text_details": "Progress is steady, but verifications are ambiguous and some figures are off."
-    },
-    {
-        "account_id": "ACC9503",
-        "project_id": "PRJ9406",
-        "predefined_health": "Critical",
-        "free_text_details": "Major errors reported, nonetheless, intermittent fixes are in place - inconsistent improvements."
-    },
-    {
-        "account_id": "ACC9504",
-        "project_id": "PRJ9407",
-        "predefined_health": "Good",
-        "free_text_details": "Milestones were clearly met; performance is top-notch and deliverables shine."
-    },
-    {
-        "account_id": "ACC9504",
-        "project_id": "PRJ9408",
-        "predefined_health": "Warning",
-        "free_text_details": "Outputs are mixed; clear in parts, yet overall progress seems rushed and typos occur."
-    },
-    {
-        "account_id": "ACC9505",
-        "project_id": "PRJ9409",
-        "predefined_health": "Critical",
-        "free_text_details": "System instability noted, multiple faults exist despite some recovery successes."
-    },
-    {
-        "project_id": "PRJ9410",
-        "predefined_health": "Good",
-        "free_text_details": "Overall clear progress, though updates are incomplete at times."
-    },
-    {
-        "account_id": "ACC9506",
-        "project_id": "PRJ9411",
-        "predefined_health": "Warning",
-        "free_text_details": "Metrics are positive; however, slight discrepancies in data continue to raise doubts."
-    },
-    {
-        "account_id": "ACC9505",
-        "project_id": "PRJ9412",
+        "account_id": "ACC512",
+        "project_id": "PRJ516",
         "predefined_health": "Critical",
         "free_text_details": ""
     },
     {
-        "account_id": "ACC9507",
-        "project_id": "PRJ9413",
+        "account_id": "ACC503",
+        "project_id": "PRJ517",
         "predefined_health": "Good",
-        "free_text_details": "Project outcomes are excellent with consistent performance, though occasional conflicts arise."
+        "free_text_details": "Observations confirm steady improvements; minor setbacks occur occasionally."
     },
     {
-        "account_id": "ACC9508",
-        "project_id": "PRJ9414",
-        "predefined_health": "Mediocre",
-        "free_text_details": "Reports show results but some metrics are conflicted; performance uncertain."
-    },
-    {
-        "account_id": "ACC9506",
-        "project_id": "PRJ9415",
-        "predefined_health": "Critical",
-        "free_text_details": "Critical failures observed, yet improvements are reported in sporadic intervals despite typos."
-    },
-    {
-        "account_id": "ACC9507",
-        "project_id": "PRJ9416",
-        "predefined_health": "Good",
-        "free_text_details": "Delivery is on target; objectives clear, though some sections were hastily written."
-    },
-    {
-        "account_id": "ACC9508",
-        "project_id": "PRJ9417",
+        "account_id": "ACC513",
+        "project_id": "PRJ518",
         "predefined_health": "Warning",
-        "free_text_details": "Better progress noted but contradictory updates leave room for doubt and confusion."
+        "free_text_details": "Performance data conflict: positive results in some areas, issues in others persist."
     },
     {
-        "account_id": "ACC9509",
+        "account_id": "ACC514",
+        "project_id": "PRJ519",
         "predefined_health": "Critical",
-        "free_text_details": "Severe issues detected; system reliability is questionable with incomplete logs."
+        "free_text_details": "Fatal errors causing frequent system halts; recovery procedures not consistently effective."
     },
     {
-        "account_id": "ACC9510",
-        "project_id": "PRJ9419",
+        "account_id": "ACC515",
+        "project_id": "PRJ520",
         "predefined_health": "Good",
-        "free_text_details": "All key targets met with precision and clarity; minor glitches noted but overall success achieved."
+        "free_text_details": "Operations appear consistent; most checks passing, though some reports remain incomplete."
     },
     {
-        "account_id": "ACC9511",
-        "project_id": "PRJ9420",
+        "account_id": "ACC501",
+        "project_id": "PRJ501",
+        "predefined_health": "Good",
+        "free_text_details": "Everything is going as planned with strong performance and timely updates."
+    },
+    {
+        "account_id": "ACC502",
+        "project_id": "PRJ502",
         "predefined_health": "Warning",
-        "free_text_details": "Progress is evident though some details remain vague; further clarification needed sometimes."
+        "free_text_details": "Progress sometimes exceeds expectations, yet delays occur unexpectedly."
+    },
+    {
+        "account_id": "ACC503",
+        "project_id": "PRJ503",
+        "predefined_health": "Critical",
+        "free_text_details": "Multiple failures observed; system crashes and critical errors persist consistently."
+    },
+    {
+        "account_id": "ACC501",
+        "project_id": "PRJ504",
+        "predefined_health": "Good",
+        "free_text_details": "Solid performance with all systems operational; though minor delays were noted."
+    },
+    {
+        "account_id": "ACC502",
+        "project_id": "PRJ505",
+        "predefined_health": "Warning",
+        "free_text_details": "Timely updates are provided but occasional reports conflict with actual performance."
+    },
+    {
+        "project_id": "PRJ506",
+        "predefined_health": "Critical",
+        "free_text_details": "Unexpected shutdowns noted; repairs attempted but success is uncertain."
+    },
+    {
+        "account_id": "ACC503",
+        "project_id": "PRJ507",
+        "predefined_health": "Good",
+        "free_text_details": "Consistent output observed; no major issues reported even with minor typos."
+    },
+    {
+        "account_id": "ACC504",
+        "project_id": "PRJ508",
+        "predefined_health": "Warning",
+        "free_text_details": "Progress is visible in some areas, yet other segments lag behind."
+    },
+    {
+        "account_id": "ACC505",
+        "project_id": "PRJ509",
+        "predefined_health": "Critical",
+        "free_text_details": "System failure rate high; repeated errors, unpredictable results, and inconsistencies noticed."
+    },
+    {
+        "account_id": "ACC506",
+        "project_id": "PRJ510",
+        "predefined_health": "Good",
+        "free_text_details": "All benchmarks met; steady advance with minor hiccups here and there."
+    },
+    {
+        "account_id": "ACC507",
+        "project_id": "PRJ511",
+        "predefined_health": "Warning",
+        "free_text_details": "Data indicates improvement, but some outputs are contradictory\u2014 unclear why."
+    },
+    {
+        "account_id": "ACC508",
+        "project_id": "PRJ512",
+        "predefined_health": "Critical",
+        "free_text_details": "Components malfunction repeatedly; operations halted abruptly sometimes."
+    },
+    {
+        "account_id": "ACC509",
+        "project_id": "PRJ513",
+        "predefined_health": "Good",
+        "free_text_details": "Project ahead of schedule with evident progress, despite sporadic delays."
+    },
+    {
+        "account_id": "ACC510",
+        "project_id": "PRJ514",
+        "predefined_health": "Warning",
+        "free_text_details": "Mixed signals: some metrics excel while others fail; overall, progress is uneven."
+    },
+    {
+        "account_id": "ACC511",
+        "project_id": "PRJ515",
+        "predefined_health": "Critical",
+        "free_text_details": "Severe issues: system instability, frequent crashes and errors make reliability doubtful."
+    },
+    {
+        "account_id": "ACC512",
+        "project_id": "PRJ516",
+        "predefined_health": "Excellent",
+        "free_text_details": "Updates are frequent but there are conflicting performance logs."
+    },
+    {
+        "account_id": "ACC513",
+        "project_id": "PRJ517",
+        "predefined_health": "Good",
+        "free_text_details": "Stable operations with clear deliverables; minor issues briefly noted."
+    },
+    {
+        "account_id": "ACC514",
+        "project_id": "PRJ518",
+        "predefined_health": "Warning",
+        "free_text_details": "Some phases perform well while others underperform; evaluation remains partly inconclusive."
+    },
+    {
+        "account_id": "ACC515",
+        "project_id": "PRJ519",
+        "predefined_health": "Critical",
+        "free_text_details": "Fatal errors encountered; system halts often and recovery procedures lag."
+    },
+    {
+        "account_id": "ACC516",
+        "project_id": "PRJ520",
+        "predefined_health": "Good",
+        "free_text_details": "Infrastructure is solid, though some areas need further attention."
+    },
+    {
+        "account_id": "ACC601",
+        "project_id": "PRJ601",
+        "predefined_health": "Good",
+        "free_text_details": "Everything is going as planned with strong performance and timely updates."
+    },
+    {
+        "account_id": "ACC602",
+        "project_id": "PRJ602",
+        "predefined_health": "Warning",
+        "free_text_details": "Progress sometimes exceeds expectations, yet delays occur unexpectedly."
+    },
+    {
+        "account_id": "ACC603",
+        "project_id": "PRJ603",
+        "predefined_health": "Critical",
+        "free_text_details": "Multiple failures observed; system crashes and critical errors persist consistently."
+    },
+    {
+        "account_id": "ACC601",
+        "project_id": "PRJ604",
+        "predefined_health": "Good",
+        "free_text_details": "Solid performance with all systems operational; though minor delays were noted."
+    },
+    {
+        "account_id": "ACC602",
+        "project_id": "PRJ605",
+        "predefined_health": "Warning",
+        "free_text_details": "Timely updates are provided but occasional reports conflict with actual performance."
+    },
+    {
+        "project_id": "PRJ606",
+        "predefined_health": "Critical",
+        "free_text_details": "Unexpected shutdowns noted; repairs attempted but success is uncertain."
+    },
+    {
+        "account_id": "ACC603",
+        "project_id": "PRJ607",
+        "predefined_health": "Good",
+        "free_text_details": "Consistent output observed; no major issues reported even with minor typos."
+    },
+    {
+        "account_id": "ACC604",
+        "project_id": "PRJ608",
+        "predefined_health": "Warning",
+        "free_text_details": "Progress is visible in some areas, yet other segments lag behind."
+    },
+    {
+        "account_id": "ACC605",
+        "project_id": "PRJ609",
+        "predefined_health": "Critical",
+        "free_text_details": "System failure rate high; repeated errors, unpredictable results, and inconsistencies noticed."
+    },
+    {
+        "account_id": "ACC606",
+        "project_id": "PRJ610",
+        "predefined_health": "Good",
+        "free_text_details": "All benchmarks met; steady advance with minor hiccups here and there."
+    },
+    {
+        "account_id": "ACC607",
+        "project_id": "PRJ611",
+        "predefined_health": "Warning",
+        "free_text_details": "Data indicates improvement, but some outputs are contradictory\u2014 unclear why."
+    },
+    {
+        "account_id": "ACC608",
+        "project_id": "PRJ612",
+        "predefined_health": "Critical",
+        "free_text_details": "Components malfunction repeatedly; operations halted abruptly sometimes."
+    },
+    {
+        "account_id": "ACC609",
+        "project_id": "PRJ613",
+        "predefined_health": "Good",
+        "free_text_details": "Project ahead of schedule with evident progress, despite sporadic delays."
+    },
+    {
+        "account_id": "ACC610",
+        "project_id": "PRJ614",
+        "predefined_health": "Warning",
+        "free_text_details": "Mixed signals: some metrics excel while others fail; overall, progress is uneven."
+    },
+    {
+        "account_id": "ACC611",
+        "project_id": "PRJ615",
+        "predefined_health": "Critical",
+        "free_text_details": "Criteria not met; frequent system errors and unexpected downtimes."
+    },
+    {
+        "account_id": "ACC612",
+        "project_id": "PRJ616",
+        "predefined_health": "Good",
+        "free_text_details": "Everything functioning normally; deliverables are on schedule."
+    },
+    {
+        "account_id": "ACC613",
+        "project_id": "PRJ617",
+        "predefined_health": "Warning",
+        "free_text_details": "Mixed updates; clear metrics occasionally, yet further details are missing."
+    },
+    {
+        "account_id": "ACC614",
+        "project_id": "PRJ618",
+        "predefined_health": "Critical",
+        "free_text_details": "System unstable; crashes, errors, and typos making the report hard to trust."
+    },
+    {
+        "account_id": "ACC615",
+        "project_id": "PRJ619",
+        "predefined_health": "Good",
+        "free_text_details": ""
+    },
+    {
+        "account_id": "ACC616",
+        "project_id": "PRJ620",
+        "predefined_health": "Warning",
+        "free_text_details": "Updates show rapid progress but contradictory info and incomplete sentences make review difficult."
+    },
+    {
+        "account_id": "ACC701",
+        "project_id": "PRJ601",
+        "predefined_health": "Good",
+        "free_text_details": "Everything is going as planned with strong performance and timely updates."
+    },
+    {
+        "account_id": "ACC702",
+        "project_id": "PRJ602",
+        "predefined_health": "Warning",
+        "free_text_details": "Progress sometimes exceeds expectations, yet delays occur unexpectedly."
+    },
+    {
+        "account_id": "ACC703",
+        "project_id": "PRJ603",
+        "predefined_health": "Critical",
+        "free_text_details": "Multiple failures observed; system crashes frequently and errors persist consistently."
+    },
+    {
+        "account_id": "ACC701",
+        "project_id": "PRJ604",
+        "predefined_health": "Good",
+        "free_text_details": "Solid performance with all systems operational; though minor delays and some incomplete logs noted."
+    },
+    {
+        "account_id": "ACC702",
+        "project_id": "PRJ605",
+        "predefined_health": "Warning",
+        "free_text_details": "Timely updates provided but sometimes reports conflict, and metrics seem ambiguous."
+    },
+    {
+        "project_id": "PRJ606",
+        "predefined_health": "Critical",
+        "free_text_details": "Unexpected shutdowns noted; repairs are attempted but success is uncertain."
+    },
+    {
+        "account_id": "ACC703",
+        "project_id": "PRJ607",
+        "predefined_health": "Good",
+        "free_text_details": "Consistent output observed; everything appears optimized despite occasional typos."
+    },
+    {
+        "account_id": "ACC704",
+        "project_id": "PRJ608",
+        "predefined_health": "Warning",
+        "free_text_details": "Progress visible in some modules, yet other segments lag badly\u2014data sometimes contradicts itself."
+    },
+    {
+        "account_id": "ACC705",
+        "project_id": "PRJ609",
+        "predefined_health": "Critical",
+        "free_text_details": "System failure rate is high; repeated errors and unpredictable results make stability questionable."
+    },
+    {
+        "account_id": "ACC706",
+        "project_id": "PRJ610",
+        "predefined_health": "Good",
+        "free_text_details": "All benchmarks met; operations are smooth with only minor hiccups here and there."
+    },
+    {
+        "account_id": "ACC707",
+        "project_id": "PRJ611",
+        "predefined_health": "Warning",
+        "free_text_details": "Data shows improvement but outputs are sometimes contradictory \u2014 unclear why details differ."
+    },
+    {
+        "account_id": "ACC708",
+        "project_id": "PRJ612",
+        "predefined_health": "Critical",
+        "free_text_details": "Components malfunction repeatedly; operations stop abruptly at times, leaving issues unresolved."
+    },
+    {
+        "account_id": "ACC709",
+        "project_id": "PRJ613",
+        "predefined_health": "Good",
+        "free_text_details": "Project is ahead of schedule with evident progress, though documentation is occasionally incomplete."
+    },
+    {
+        "account_id": "ACC710",
+        "project_id": "PRJ614",
+        "predefined_health": "Warning",
+        "free_text_details": "Mixed signals: some metrics excel while others fall short; overall progress is uneven and uncertain."
+    },
+    {
+        "account_id": "ACC711",
+        "project_id": "PRJ615",
+        "predefined_health": "Critical",
+        "free_text_details": "Criteria not met; frequent system errors and unexpected downtimes cause major disruptions."
+    },
+    {
+        "account_id": "ACC712",
+        "project_id": "PRJ616",
+        "predefined_health": "Good",
+        "free_text_details": "Everything functioning normally; deliverables are on schedule with minor, if any, issues."
+    },
+    {
+        "account_id": "ACC713",
+        "project_id": "PRJ617",
+        "predefined_health": "Warning",
+        "free_text_details": "Mixed updates: clear metrics sometimes, but further details are missing and some parts are vague."
+    },
+    {
+        "account_id": "ACC714",
+        "project_id": "PRJ618",
+        "predefined_health": "Critical",
+        "free_text_details": "System is unstable; crashes, errors and even typos make the report hard to trust, and progress halted."
+    },
+    {
+        "account_id": "ACC715",
+        "project_id": "PRJ619",
+        "predefined_health": "Good",
+        "free_text_details": ""
+    },
+    {
+        "account_id": "ACC716",
+        "project_id": "PRJ620",
+        "predefined_health": "Warning",
+        "free_text_details": "Updates show rapid progress but contradictory info and incomplete sentences make review difficult."
+    },
+    {
+        "account_id": "ACC801",
+        "project_id": "PRJ801",
+        "predefined_health": "Good",
+        "free_text_details": "The project is performing excellently with clear milestones and steady progress."
+    },
+    {
+        "account_id": "ACC802",
+        "project_id": "PRJ802",
+        "predefined_health": "Warning",
+        "free_text_details": "Some deliverables are on time, but there are noticeable delays; performance is uneven."
+    },
+    {
+        "account_id": "ACC803",
+        "project_id": "PRJ803",
+        "predefined_health": "Critical",
+        "free_text_details": "Frequent crashes and multiple errors observed; overall system reliability is in question."
+    },
+    {
+        "account_id": "ACC801",
+        "project_id": "PRJ804",
+        "predefined_health": "Good",
+        "free_text_details": "Clear progress with consistent updates, although some parts of the report seem incomplete."
+    },
+    {
+        "account_id": "ACC802",
+        "project_id": "PRJ805",
+        "predefined_health": "Warning",
+        "free_text_details": "Metrics indicate improvement but some data points contradict each other; results are mixed."
+    },
+    {
+        "account_id": "ACC803",
+        "project_id": "PRJ806",
+        "predefined_health": "Critical",
+        "free_text_details": "Major failures and unexpected shutdowns \u2014 the system falls apart at critical moments."
+    },
+    {
+        "account_id": "ACC804",
+        "project_id": "PRJ807",
+        "predefined_health": "Good",
+        "free_text_details": "All systems operational with overall positive performance and minor hiccups."
+    },
+    {
+        "account_id": "ACC805",
+        "project_id": "PRJ808",
+        "predefined_health": "Warning",
+        "free_text_details": "Progress is visible in some areas, yet other segments lag; details are sometimes ambiguous."
+    },
+    {
+        "account_id": "ACC806",
+        "project_id": "PRJ809",
+        "predefined_health": "Critical",
+        "free_text_details": "High failure rate; repeated errors and unpredictable behavior make stability questionable."
+    },
+    {
+        "account_id": "ACC807",
+        "project_id": "PRJ810",
+        "predefined_health": "Good",
+        "free_text_details": "Project is achieving all benchmarks with steady progress and clear objectives."
+    },
+    {
+        "account_id": "ACC808",
+        "project_id": "PRJ811",
+        "predefined_health": "Warning",
+        "free_text_details": "Data shows improvement but outputs are sometimes contradictory \u2014 overall, the results are mixed."
+    },
+    {
+        "account_id": "ACC809",
+        "project_id": "PRJ812",
+        "predefined_health": "Critical",
+        "free_text_details": "Components malfunction repeatedly; operations stop suddenly leaving unresolved issues."
+    },
+    {
+        "account_id": "ACC810",
+        "project_id": "PRJ813",
+        "predefined_health": "Good",
+        "free_text_details": "Project is ahead of schedule with evident progress, though some reports are partially incomplete."
+    },
+    {
+        "account_id": "ACC811",
+        "project_id": "PRJ814",
+        "predefined_health": "Warning",
+        "free_text_details": "Mixed signals observed: while some metrics excel, others fall short, making overall status unclear."
+    },
+    {
+        "account_id": "ACC812",
+        "project_id": "PRJ815",
+        "predefined_health": "Critical",
+        "free_text_details": "Criteria not met; frequent system errors and unexpected downtimes cause major disruptions."
+    },
+    {
+        "project_id": "PRJ816",
+        "predefined_health": "Good",
+        "free_text_details": "Everything functioning normally with deliverables on track, despite a few missing details."
+    },
+    {
+        "account_id": "ACC813",
+        "project_id": "PRJ817",
+        "predefined_health": "Fair",
+        "free_text_details": "Updates provided are frequent, yet performance logs are contradictory and confusing."
+    },
+    {
+        "account_id": "ACC814",
+        "project_id": "PRJ818",
+        "predefined_health": "Warning",
+        "free_text_details": ""
+    },
+    {
+        "account_id": "ACC815",
+        "project_id": "PRJ819",
+        "predefined_health": "Critical",
+        "free_text_details": "System occasionally halts and then resumes abruptly; progress details incomplete and partly unclear"
+    },
+    {
+        "account_id": "ACC816",
+        "project_id": "PRJ820",
+        "predefined_health": "Good",
+        "free_text_details": "Infrastructure remains robust with consistent performance, although minor issues persist."
     }
 ]

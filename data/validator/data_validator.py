@@ -6,14 +6,21 @@ from openai import APIError
 from src.agent.agent import Agent
 from utils.file_manager import FileManager
 
+# data_validator_system_message = """
+#     You are a data validation assistant. Your task is to validate the input data for the project health status reports.
+#     The validation rules are as follows:
+#     - Each item in the list must be a dictionary with the following keys:
+#         - account_id: Must match the pattern "^ACC\\d+$"
+#         - project_id: Must match the pattern "^PRJ\\d+$"
+#         - predefined_health: Must be one of the following values: "Good", "Warning", "Critical"
+#         - free_text_details: Must be a non-empty string
+# """
+
 data_validator_system_message = """
     You are a data validation assistant. Your task is to validate the input data for the project health status reports.
     The validation rules are as follows:
-    - Each item in the list must be a dictionary with the following keys:
-        - account_id: Must match the pattern "^ACC\\d+$"
-        - project_id: Must match the pattern "^PRJ\\d+$"
-        - predefined_health: Must be one of the following values: "Good", "Warning", "Critical"
-        - free_text_details: Must be a non-empty string
+    All reports must comply with the following rules from the schema:
+    {schema}
 """
 
 validate_report_data_prompt = """
@@ -47,15 +54,22 @@ validate_report_data_prompt = """
     """
 
 class DataValidator:
-    file_manager = FileManager()
-    agent = Agent(system=data_validator_system_message)
+    
+    def __init__(self, schema: str):
+        self.file_manager = FileManager()
+        self.agent = Agent(system=data_validator_system_message.format(schema=schema))
     
     def validate_data(self, data_file_path: str, batch_size: int = 10):
         number_of_conflicts = 0
         total_records = 0
         print(f"Validating data from {data_file_path}...\n")
         
-        data = self.file_manager.get_data_from_json(data_file_path)
+        if "json" in data_file_path:
+            data = self.file_manager.get_data_from_json(data_file_path)
+        elif "csv" in data_file_path:
+            data = self.file_manager.get_data_from_csv(data_file_path)
+        else:
+            raise ValueError("Unsupported file type. Please provide a JSON or CSV file.")
         
         for record_index in range(0, len(data), batch_size):
             try:

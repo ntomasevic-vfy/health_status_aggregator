@@ -5,11 +5,12 @@ system_message = """
     You are generator of these project health reports.
     
     Report contains following parameters:
-        -   account_id: Account identifier (e.g., “ACC001”, “ACC0002”, “ACC00003”). Can be the same for multiple reports.
+        -   account_id: Account identifier(e.g., “ACC001”, “ACC0002”, “ACC00003”). Can be the same for multiple reports.
         -   project_id: Unique project identifier (e.g., “PRJ001”, “PRJ0002”, “PRJ00003”). Multiple projects can be attached to the same account.
         -   predefined_health: Possible values are “Good,” “Warning,” or “Critical”.
         -   free_text_details: A variable-length project heath status description. 
     
+    All parameters are required.
     Each generated report must be unique and must not duplicate or reuse any previously generated data, values, or examples.
 """
 

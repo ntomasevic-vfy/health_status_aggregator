@@ -1,27 +1,36 @@
 {
-    "schema": {
-        "account_id": {
-            "type": "string",
-            "pattern": "^ACC[0-9]+$",
-            "description": "Unique identifier for an account. It must start with 'ACC' followed by one or more digits (e.g., 'ACC001', 'ACC0002', 'ACC00003')."
-        },
-        "project_id": {
-            "type": "string",
-            "pattern": "^PRJ[0-9]+$",
-            "description": "Unique project identifier. It must start with 'PRJ' followed by one or more digits (e.g., 'PRJ001', 'PRJ0002', 'PRJ00003')."
-        },
-        "predefined_health": {
-            "type": "string",
-            "enum": [
-                "Good",
-                "Warning",
-                "Critical"
-            ],
-            "description": "Predefined project health status. Allowed values are 'Good', 'Warning', or 'Critical'."
-        },
-        "free_text_details": {
-            "type": "string",
-            "description": "A variable-length textual description providing additional details about the project health status."
-        }
+    "report_schema": {
+        "name": "Project Health Status Report",
+        "description": "Schema for generating unique project health status reports where all fields are required and each report is unique.",
+        "version": "1.0",
+        "fields": [
+            {
+                "name": "account_id",
+                "type": "string",
+                "description": "Account identifier. Must follow the pattern 'ACC' followed by at least three digits (e.g., 'ACC001', 'ACC0002', 'ACC00003').",
+                "pattern": "^ACC\\d{3,}$"
+            },
+            {
+                "name": "project_id",
+                "type": "string",
+                "description": "Unique project identifier. Must follow the pattern 'PRJ' followed by at least three digits (e.g., 'PRJ001', 'PRJ0002', 'PRJ00003').",
+                "pattern": "^PRJ\\d{3,}$"
+            },
+            {
+                "name": "predefined_health",
+                "type": "string",
+                "description": "The predefined health status of the project. Allowed values are 'Good', 'Warning', or 'Critical'.",
+                "enum": [
+                    "Good",
+                    "Warning",
+                    "Critical"
+                ]
+            },
+            {
+                "name": "free_text_details",
+                "type": "string",
+                "description": "A free text field providing additional details on the overall project health status. This field can contain any text, though it is required to provide context for the project status."
+            }
+        ]
     }
 }

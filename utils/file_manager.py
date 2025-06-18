@@ -9,6 +9,15 @@ class FileManager:
             output = data
         return output
     
+    def get_data_from_csv(self, file_path: str):
+        output = []
+        with open(file_path, "r") as csv_file:
+            reader = csv.reader(csv_file)
+            header = next(reader)  # Read the header
+            for row in reader:
+                output.append(row)
+        return output
+    
     def write_json_lines(self, file_path: str, data: str):
         with open(file_path, "w") as f:
             json_data = json.loads(data)
