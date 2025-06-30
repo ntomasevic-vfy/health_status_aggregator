@@ -1,20 +1,9 @@
 import json
 import time
-from urllib import response
 
 from openai import APIError
 from src.agent.agent import Agent
 from utils.file_manager import FileManager
-
-# data_validator_system_message = """
-#     You are a data validation assistant. Your task is to validate the input data for the project health status reports.
-#     The validation rules are as follows:
-#     - Each item in the list must be a dictionary with the following keys:
-#         - account_id: Must match the pattern "^ACC\\d+$"
-#         - project_id: Must match the pattern "^PRJ\\d+$"
-#         - predefined_health: Must be one of the following values: "Good", "Warning", "Critical"
-#         - free_text_details: Must be a non-empty string
-# """
 
 data_validator_system_message = """
     You are a data validation assistant. Your task is to validate the input data for the project health status reports.
@@ -24,22 +13,19 @@ data_validator_system_message = """
 """
 
 validate_report_data_prompt = """
-    Validate the list of project health status reports between {delimiters}:
-    {delimiters}
+    Validate the list of project health status reports between ---- delimiters:
+    ----
     {data}
-    {delimiters}
+    ----
 
     Please ensure that the data adheres to the validation rules specified in the system message.
     
     If all the data are valid based on rules specified in the system, return a JSON object with the following structure:
-    {delimiters}
     {{
         "total_records": <total number of records>
     }}
-    {delimiters}
     
     If not all the data is valid based on rules specified in system message, return a JSON object with the following structure:
-    {delimiters}
     {{
         "invalid_count": <number of invalid records>,
         "invalid_records": [
@@ -50,7 +36,6 @@ validate_report_data_prompt = """
             }}
         ]
     }}
-    {delimiters}
     """
 
 class DataValidator:
@@ -73,7 +58,7 @@ class DataValidator:
         
         for record_index in range(0, len(data), batch_size):
             try:
-                response = self.agent(message=validate_report_data_prompt.format(data=data[record_index:record_index + batch_size], delimiters="###"))
+                response = self.agent(message=validate_report_data_prompt.format(data=data[record_index:record_index + batch_size]))
                 
                 json_response = json.loads(response)
                 
