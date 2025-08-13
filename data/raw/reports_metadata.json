@@ -1,0 +1,50 @@
+{
+  "schema": "Project Health Status Report",
+  "description": "This dataset contains health status reports for projects managed by an account. Each report includes unique identifiers for the account and project, a predefined health indicator, and a free text detail field that describes additional project status information.",
+  "fields": [
+    {
+      "field_name": "account_id",
+      "description": "A unique identifier for the account associated with the project. Format typically 'ACC' followed by three or more digits.",
+      "data_type": "string",
+      "required": true,
+      "constraints": {
+        "pattern": "^ACC\\d+$",
+        "example": "ACC001"
+      }
+    },
+    {
+      "field_name": "project_id",
+      "description": "A unique identifier for the project. Format typically 'PRJ' followed by three or more digits.",
+      "data_type": "string",
+      "required": true,
+      "constraints": {
+        "pattern": "^PRJ\\d+$",
+        "example": "PRJ001"
+      }
+    },
+    {
+      "field_name": "predefined_health",
+      "description": "A categorical indicator of the overall project health status.",
+      "data_type": "string",
+      "required": true,
+      "constraints": {
+        "allowed_values": [
+          "Good",
+          "Warning",
+          "Critical"
+        ],
+        "example": "Good"
+      }
+    },
+    {
+      "field_name": "free_text_details",
+      "description": "A free text description providing additional details about the project's progress, challenges, and observations. It may include clear statements, ambiguous notes, contradictory messages, typos, or incomplete sentences.",
+      "data_type": "string",
+      "required": true,
+      "constraints": {
+        "example": "Project is on schedule and under budget but facing resource allocation challenges."
+      }
+    }
+  ],
+  "notes": "Reports may contain edge cases such as missing required parameters or free text details containing typos, conflicting, or incomplete information. Ensure that the consuming application is designed to handle such cases gracefully."
+}

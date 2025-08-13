@@ -8,24 +8,29 @@ from utils.file_manager import FileManager
 data_validator_system_message = """
     You are a data validation assistant. Your task is to validate the input data for the project health status reports.
     The validation rules are as follows:
-    All reports must comply with the following rules from the schema:
+    All reports must comply with the following rules from the metadata schema:
+    <schema>
     {schema}
+    </schema>
 """
 
 validate_report_data_prompt = """
-    Validate the list of project health status reports between ---- delimiters:
-    ----
+    Validate the following list of project health status reports:
+    <reports>
     {data}
-    ----
+    </reports>
 
     Please ensure that the data adheres to the validation rules specified in the system message.
     
     If all the data are valid based on rules specified in the system, return a JSON object with the following structure:
+    <structure>
     {{
         "total_records": <total number of records>
     }}
+    </structure>
     
     If not all the data is valid based on rules specified in system message, return a JSON object with the following structure:
+    <structure>
     {{
         "invalid_count": <number of invalid records>,
         "invalid_records": [
@@ -36,6 +41,8 @@ validate_report_data_prompt = """
             }}
         ]
     }}
+    </structure>
+    Ensure that the JSON is well-formed and properly formatted.
     """
 
 class DataValidator:
@@ -58,7 +65,11 @@ class DataValidator:
         
         for record_index in range(0, len(data), batch_size):
             try:
-                response = self.agent(message=validate_report_data_prompt.format(data=data[record_index:record_index + batch_size]))
+                response = self.agent(
+                    message=validate_report_data_prompt.format(
+                        data=data[record_index:record_index + batch_size]
+                    )
+                )
                 
                 json_response = json.loads(response)
                 
@@ -85,7 +96,11 @@ class DataValidator:
 
     def validate_batch(self, batch_size, data, record_index):
         
-        response = self.agent(message=validate_report_data_prompt.format(data=data[record_index:record_index + batch_size], delimiters="###"))
+        response = self.agent(
+            message=validate_report_data_prompt.format(
+                data=data[record_index:record_index + batch_size]
+            )
+        )
                 
         json_response = json.loads(response)
                 

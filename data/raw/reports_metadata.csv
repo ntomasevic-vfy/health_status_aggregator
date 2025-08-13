@@ -1,0 +1,5 @@
+field_name,description,data_type,required,value_ranges
+"account_id","Unique identifier for the account associated with the project. Format: 'ACC' followed by one or more digits.","string",true,"Pattern: ^ACC\\d+$ (e.g., ACC001)"
+"project_id","Unique identifier for the project. Format: 'PRJ' followed by one or more digits.","string",true,"Pattern: ^PRJ\\d+$ (e.g., PRJ001)"
+"predefined_health","Categorical indicator representing the project's overall health status.","string",true,"Allowed values: Good, Warning, Critical"
+"free_text_details","Free text description providing additional project details. This field may contain direct statements, ambiguous or conflicting information, typos, and incomplete entries.","string",true,"Any text; no fixed format or constraints"

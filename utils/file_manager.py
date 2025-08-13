@@ -38,7 +38,7 @@ class FileManager:
         
         if file_type == "json":
             with open(file_path, "w") as f:
-                json.dump(data, f, indent=4)
+                json.dump(data, f, indent=2)
         elif file_type == "csv":
             with open(file_path, "w", newline='') as f:
                f.write(data)

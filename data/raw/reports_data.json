@@ -1,0 +1,592 @@
+[
+  {
+    "account_id": "ACC100",
+    "project_id": "PRJ100",
+    "predefined_health": "Good",
+    "free_text_details": "Project progressing smoothly with allocated budget and delivered milestones."
+  },
+  {
+    "account_id": "ACC101",
+    "project_id": "PRJ101",
+    "predefined_health": "Warning",
+    "free_text_details": "Delayed vendor input despite positive client feedback. Risks identified."
+  },
+  {
+    "account_id": "ACC102",
+    "project_id": "PRJ102",
+    "predefined_health": "Critical",
+    "free_text_details": "Overall healthy but facing timeline risks, unclear budget forecasts."
+  },
+  {
+    "account_id": "ACC103",
+    "project_id": "PRJ103",
+    "predefined_health": "Good",
+    "free_text_details": "On schedule and under budget; however, minor issues with resource allocation."
+  },
+  {
+    "account_id": "ACC104",
+    "project_id": "PRJ104",
+    "predefined_health": "Warning",
+    "free_text_details": "Mixed signals: great client partnership but internal team delays noted."
+  },
+  {
+    "account_id": "ACC105",
+    "project_id": "PRJ105",
+    "free_text_details": "Progress is stable, but upcoming milestone is uncertain due to shifting priorities."
+  },
+  {
+    "account_id": "ACC106",
+    "project_id": "PRJ106",
+    "predefined_health": "Critical",
+    "free_text_details": "Budget overrun concerns combined with ambiguous schedule updates; issues remain unresolved."
+  },
+  {
+    "account_id": "ACC107",
+    "project_id": "PRJ107",
+    "predefined_health": "Good",
+    "free_text_details": "On track, team synergy is strong. Some minor discrepancies in timesheets observed."
+  },
+  {
+    "project_id": "PRJ108",
+    "predefined_health": "Warning",
+    "free_text_details": "Delayed deliverables and occasional missed deadlines, but client approval remains high."
+  },
+  {
+    "account_id": "ACC109",
+    "project_id": "PRJ109",
+    "predefined_health": "Critical",
+    "free_text_details": "Critical issues with vendor delays; overall momentum is at risk. unclear next steps."
+  },
+  {
+    "account_id": "ACC110",
+    "project_id": "PRJ110",
+    "predefined_health": "Good",
+    "free_text_details": "All systems operational. Nimble and effective, no major issues detected."
+  },
+  {
+    "account_id": "ACC111",
+    "project_id": "PRJ111",
+    "predefined_health": "Warning",
+    "free_text_details": "Mixed reviews: some areas are stellar, while others show potential timeline risks."
+  },
+  {
+    "account_id": "ACC112",
+    "project_id": "PRJ112",
+    "predefined_health": "Critical",
+    "free_text_details": "Budget low, timeline extnd, almost no update... several tasks unfinished."
+  },
+  {
+    "account_id": "ACC113",
+    "project_id": "PRJ113",
+    "predefined_health": "Good",
+    "free_text_details": "Progressing as planned. Occasional minor hiccups not affecting overall status."
+  },
+  {
+    "account_id": "ACC114",
+    "project_id": "PRJ114",
+    "predefined_health": "Warning",
+    "free_text_details": "Client reports high satisfaction; however, internal metrics show delay. Mixed signals overall."
+  },
+  {
+    "account_id": "ACC115",
+    "project_id": "PRJ115",
+    "predefined_health": "Critical",
+    "free_text_details": "Project seems g0od but risks many unknown impeding factors. Some parts are off or incomplete."
+  },
+  {
+    "account_id": "ACC116",
+    "project_id": "PRJ116",
+    "predefined_health": "Good",
+    "free_text_details": "Project maintained a steady pace. No red flags, though a minor budget variance is noted."
+  },
+  {
+    "account_id": "ACC117",
+    "project_id": "PRJ117",
+    "predefined_health": "Warning",
+    "free_text_details": "A blend of positive milestones with scattered scheduling conflicts. Needs additional review."
+  },
+  {
+    "account_id": "ACC118",
+    "project_id": "PRJ118",
+    "predefined_health": "Critical",
+    "free_text_details": "Systemic issues detected; project objectives now at risk. Incomplete reporting and mixed data trends observed."
+  },
+  {
+    "account_id": "ACC119",
+    "project_id": "PRJ119",
+    "predefined_health": "Good",
+    "free_text_details": "Solid progress and strong team dynamics. Minor concern regarding overlapping resource assignments."
+  },
+  {
+    "account_id": "ACC201",
+    "project_id": "PRJ201",
+    "predefined_health": "Good",
+    "free_text_details": "Project on target with optimal resource usage and punctual deliverables."
+  },
+  {
+    "account_id": "ACC202",
+    "project_id": "PRJ202",
+    "predefined_health": "Warning",
+    "free_text_details": "Schedule slipping slightly; budget remains acceptable though client concerns are mounting."
+  },
+  {
+    "account_id": "ACC203",
+    "project_id": "PRJ203",
+    "predefined_health": "Critical",
+    "free_text_details": "Severe delays in delivery and ongoing communication issues; risks are escalating."
+  },
+  {
+    "account_id": "ACC204",
+    "project_id": "PRJ204",
+    "predefined_health": "Good",
+    "free_text_details": "Efficient progress with coordinated teamwork; milestones being met consistently."
+  },
+  {
+    "account_id": "ACC205",
+    "project_id": "PRJ205",
+    "predefined_health": "Warning",
+    "free_text_details": "Discrepancies noted in reporting\u2014internal data conflicts with client-side feedback."
+  },
+  {
+    "account_id": "ACC206",
+    "project_id": "PRJ206",
+    "predefined_health": "Critical",
+    "free_text_details": "Major resource shortage combined with supply chain hiccups; project at risk of derailing."
+  },
+  {
+    "account_id": "ACC207",
+    "project_id": "PRJ207",
+    "free_text_details": "Budget on track but timeline not clear; progress updates seem incomplete and ambiguous."
+  },
+  {
+    "account_id": "ACC208",
+    "project_id": "PRJ208",
+    "predefined_health": "Good",
+    "free_text_details": "Stable outputs with only occasional scheduling conflicts; overall performance remains nominal."
+  },
+  {
+    "project_id": "PRJ209",
+    "predefined_health": "Warning",
+    "free_text_details": "Delivery appears fast in parts yet minor delays are observable; signals are mixed."
+  },
+  {
+    "account_id": "ACC210",
+    "project_id": "PRJ210",
+    "predefined_health": "Critical",
+    "free_text_details": "High priority risks identified amidst redistributed resource allocation; urgent action requried."
+  },
+  {
+    "account_id": "ACC211",
+    "project_id": "PRJ211",
+    "predefined_health": "Good",
+    "free_text_details": "On track with key milestones achieved; expectations for increased throughput are positive."
+  },
+  {
+    "account_id": "ACC212",
+    "project_id": "PRJ212",
+    "predefined_health": "Warning",
+    "free_text_details": "Stalled progress due to intermittent IT support issues; further review is needed."
+  },
+  {
+    "account_id": "ACC213",
+    "project_id": "PRJ213",
+    "predefined_health": "Critical",
+    "free_text_details": "Objectives are misaligned: some areas show progress while others lag severely behind."
+  },
+  {
+    "account_id": "ACC214",
+    "project_id": "PRJ214",
+    "predefined_health": "Good",
+    "free_text_details": "Balanced approach with excellent client satisfaction; a slight risk emerged during recent checks."
+  },
+  {
+    "account_id": "ACC215",
+    "project_id": "PRJ215",
+    "predefined_health": "Warning",
+    "free_text_details": "Bit rushed update: timeline ok but quality not proven; data seems partially incomplete."
+  },
+  {
+    "account_id": "ACC216",
+    "project_id": "PRJ216",
+    "predefined_health": "Warning",
+    "free_text_details": "Inconsistent reporting with some typos and ambiguous entries; careful re-assessment recommended."
+  },
+  {
+    "account_id": "ACC217",
+    "project_id": "PRJ217",
+    "predefined_health": "Critical",
+    "free_text_details": "Detailed review shows strong potential risk, yet shor-term outputs appear stable, contradictcting future projections."
+  },
+  {
+    "account_id": "ACC218",
+    "project_id": "PRJ218",
+    "predefined_health": "Good",
+    "free_text_details": "Solid performance metrics in line with long-term goals; minor operational jitters noted."
+  },
+  {
+    "account_id": "ACC219",
+    "project_id": "PRJ219",
+    "predefined_health": "Warning",
+    "free_text_details": "Delayed outputs contrasted by favorable client feedback; the situation remains conflicting."
+  },
+  {
+    "account_id": "ACC220",
+    "project_id": "PRJ220",
+    "predefined_health": "Critical",
+    "free_text_details": "Planning phase inefficiencies and ambiguous targets observed; several tasks remain partially executed."
+  },
+  {
+    "account_id": "ACC501",
+    "project_id": "PRJ501",
+    "predefined_health": "Good",
+    "free_text_details": "Project is on schedule with efficient resource allocation."
+  },
+  {
+    "account_id": "ACC502",
+    "project_id": "PRJ502",
+    "predefined_health": "Warning",
+    "free_text_details": "Some delays noted; budget seems stretched but manageable."
+  },
+  {
+    "account_id": "ACC503",
+    "project_id": "PRJ503",
+    "predefined_health": "Critical",
+    "free_text_details": "Severe issues: critical delays and unanticipated cost overruns have emerged."
+  },
+  {
+    "account_id": "ACC504",
+    "project_id": "PRJ504",
+    "predefined_health": "Good",
+    "free_text_details": "Milestones are consistently met, performance is stable, with resources well-managed."
+  },
+  {
+    "account_id": "ACC505",
+    "project_id": "PRJ505",
+    "predefined_health": "Warning",
+    "free_text_details": "Progress is uncertain: tasks delayed despite positive client feedback."
+  },
+  {
+    "account_id": "ACC506",
+    "project_id": "PRJ506",
+    "free_text_details": "Resource allocation optimal but scheduling erratic; further review needed."
+  },
+  {
+    "account_id": "ACC507",
+    "project_id": "PRJ507",
+    "predefined_health": "Critical",
+    "free_text_details": "Timeline incomplete, reports show conflicting signals and a few typos ('unkown' issues noted)."
+  },
+  {
+    "account_id": "ACC508",
+    "project_id": "PRJ508",
+    "predefined_health": "Good",
+    "free_text_details": "Steady growth observed; project ahead of deadlines with minor issues corrected promptly."
+  },
+  {
+    "account_id": "ACC509",
+    "project_id": "PRJ509",
+    "predefined_health": "Warning",
+    "free_text_details": "Client feedback is positive but internal data seems off; mixed signals are evident."
+  },
+  {
+    "account_id": "ACC510",
+    "project_id": "PRJ510",
+    "predefined_health": "Critical",
+    "free_text_details": "Systemic delays and budget overruns push the project near a critical threshold."
+  },
+  {
+    "account_id": "ACC511",
+    "project_id": "PRJ511",
+    "predefined_health": "Good",
+    "free_text_details": "Team collaboration is commendable; overall progress appears smooth and on track."
+  },
+  {
+    "account_id": "ACC512",
+    "project_id": "PRJ512",
+    "predefined_health": "Warning",
+    "free_text_details": "Progress details partially incomplete; some milestones reached while others remain unconfirmed."
+  },
+  {
+    "account_id": "ACC513",
+    "project_id": "PRJ513",
+    "predefined_health": "Critical",
+    "free_text_details": "Major error: scheduling not aligning with deliverables; risk level is high with misaligned priorities."
+  },
+  {
+    "account_id": "ACC514",
+    "project_id": "PRJ514",
+    "predefined_health": "Good",
+    "free_text_details": "Client satisfaction remains high with consistent commissioning and steady progress."
+  },
+  {
+    "account_id": "ACC515",
+    "project_id": "PRJ515",
+    "predefined_health": "Warning",
+    "free_text_details": "Reports indicate minor discrepancies; timeline adjustments are needed moving forward."
+  },
+  {
+    "account_id": "ACC516",
+    "project_id": "PRJ516",
+    "predefined_health": "Critical",
+    "free_text_details": "Uncertain predictions with conflicting vendor reports; resourcing issues further complicate outcomes."
+  },
+  {
+    "account_id": "ACC517",
+    "project_id": "PRJ517",
+    "predefined_health": "Good",
+    "free_text_details": "Project remains on schedule and budget, demonstrating excellent overall progress."
+  },
+  {
+    "project_id": "PRJ518",
+    "predefined_health": "Warning",
+    "free_text_details": "Timelines are ambiguous; details are missing and some errors are apparent in the report."
+  },
+  {
+    "account_id": "ACC519",
+    "project_id": "PRJ519",
+    "predefined_health": "Critical",
+    "free_text_details": "Delayed responses and abrupt changes have made parts of the project unclear."
+  },
+  {
+    "account_id": "ACC520",
+    "project_id": "PRJ520",
+    "predefined_health": "Good",
+    "free_text_details": "Steady progress is maintained; all aspects of the project are well monitored and consistently delivered."
+  },
+  {
+    "account_id": "ACC601",
+    "project_id": "PRJ601",
+    "predefined_health": "Good",
+    "free_text_details": "All systems functioning as expected; project is advancing with clear milestones."
+  },
+  {
+    "account_id": "ACC602",
+    "project_id": "PRJ602",
+    "predefined_health": "Warning",
+    "free_text_details": "Minor delays observed in vendor deliveries; overall progress remains acceptable."
+  },
+  {
+    "account_id": "ACC603",
+    "project_id": "PRJ603",
+    "predefined_health": "Critical",
+    "free_text_details": "Budget overrun warnings and timeline risks; urgent corrective action needed."
+  },
+  {
+    "account_id": "ACC604",
+    "project_id": "PRJ604",
+    "predefined_health": "Good",
+    "free_text_details": "Project milestones are consistently met with robust resource planning."
+  },
+  {
+    "account_id": "ACC605",
+    "project_id": "PRJ605",
+    "predefined_health": "Warning",
+    "free_text_details": "Mixed updates: on track in some areas but encountering enviro challenges in others."
+  },
+  {
+    "account_id": "ACC606",
+    "project_id": "PRJ606",
+    "free_text_details": "Status unclear due to miscommunication and sporadic typos; detailed review recommended."
+  },
+  {
+    "account_id": "ACC607",
+    "predefined_health": "Critical",
+    "free_text_details": "Project details missing project_id; resource planning seems incomplete and confusing."
+  },
+  {
+    "account_id": "ACC608",
+    "project_id": "PRJ608",
+    "predefined_health": "Critical",
+    "free_text_details": "Multiple issues reported: overlapping tasks, escalating costs, and unresolved delays."
+  },
+  {
+    "account_id": "ACC609",
+    "project_id": "PRJ609",
+    "predefined_health": "Good",
+    "free_text_details": "Moving ahead with current resources, although there is some confusion over task priorities."
+  },
+  {
+    "account_id": "ACC610",
+    "project_id": "PRJ610",
+    "predefined_health": "Warning",
+    "free_text_details": "Occasional delays noted; instructions sometimes conflict with on-ground execution pace."
+  },
+  {
+    "account_id": "ACC611",
+    "project_id": "PRJ611",
+    "predefined_health": "Critical",
+    "free_text_details": "Major setbacks encountered with partial recovery; report data appears ambiguous and incomplete."
+  },
+  {
+    "account_id": "ACC612",
+    "project_id": "PRJ612",
+    "predefined_health": "Good",
+    "free_text_details": "Smooth execution observed with minimal intervention; project running as planned."
+  },
+  {
+    "account_id": "ACC613",
+    "project_id": "PRJ613",
+    "predefined_health": "Warning",
+    "free_text_details": "Resource shortage issues are partly undermining progress; review of allocations is advised."
+  },
+  {
+    "account_id": "ACC614",
+    "project_id": "PRJ614",
+    "predefined_health": "Critical",
+    "free_text_details": "Tasks remain incomplete with timeline and budget issues; explanation details are missing."
+  },
+  {
+    "account_id": "ACC615",
+    "project_id": "PRJ615",
+    "predefined_health": "Good",
+    "free_text_details": "Well-executed plan with clear assignments; the project is consistently on pace."
+  },
+  {
+    "account_id": "ACC616",
+    "project_id": "PRJ616",
+    "predefined_health": "Warning",
+    "free_text_details": "Conflicting updates: some phases showing advancement while others are lagging unexpectedly."
+  },
+  {
+    "account_id": "ACC617",
+    "project_id": "PRJ617",
+    "predefined_health": "Critical",
+    "free_text_details": "System errors coupled with miscommunication have left the project only half completed."
+  },
+  {
+    "account_id": "",
+    "project_id": "PRJ618",
+    "predefined_health": "Good",
+    "free_text_details": "Progress is steady overall, though one update seems off; missing account identifier noted."
+  },
+  {
+    "account_id": "ACC619",
+    "project_id": "PRJ619",
+    "predefined_health": "Warning",
+    "free_text_details": "Inconsistent data: parts of the project are ahead while others have suffered delays."
+  },
+  {
+    "account_id": "ACC620",
+    "project_id": "PRJ620",
+    "predefined_health": "Critical",
+    "free_text_details": "Incomplete report data with vague timelines and partially defined deliverables."
+  },
+  {
+    "account_id": "ACC701",
+    "project_id": "PRJ701",
+    "predefined_health": "Good",
+    "free_text_details": "Project is executing perfectly with all milestones met and budget under control."
+  },
+  {
+    "account_id": "ACC702",
+    "project_id": "PRJ702",
+    "predefined_health": "Warning",
+    "free_text_details": "Minor delays noted; vendor issues affecting timeline moderately with some resource reallocations."
+  },
+  {
+    "account_id": "ACC703",
+    "project_id": "PRJ703",
+    "predefined_health": "Critical",
+    "free_text_details": "Budget overruns and scheduling conflicts detected; urgent intervention required to mitigate risks."
+  },
+  {
+    "account_id": "ACC704",
+    "predefined_health": "Good",
+    "free_text_details": "Progressing but not sure... updates are incomplete and missing key milestones."
+  },
+  {
+    "account_id": "ACC705",
+    "project_id": "PRJ705",
+    "predefined_health": "Warning",
+    "free_text_details": "System under strain: some departments report smooth progress while others face unexpected delays."
+  },
+  {
+    "account_id": "ACC706",
+    "project_id": "PRJ706",
+    "predefined_health": "Critical",
+    "free_text_details": "Major issues: delays & overbudget. Unclear next steps; multiple typos present, 'pceful' entry noted."
+  },
+  {
+    "account_id": "ACC707",
+    "project_id": "PRJ707",
+    "predefined_health": "Good",
+    "free_text_details": "Operations remain stable though resource distribution data seems incomplete and conflicting."
+  },
+  {
+    "account_id": "ACC708",
+    "project_id": "PRJ708",
+    "free_text_details": "All looks good, but timeline concerns persist and unexpected delays occurred; further review needed."
+  },
+  {
+    "account_id": "ACC709",
+    "project_id": "PRJ709",
+    "predefined_health": "Warning",
+    "free_text_details": "Staffing levels are normal; however, client feedback is mixed and project updates are inconsistent."
+  },
+  {
+    "account_id": "ACC710",
+    "project_id": "PRJ710",
+    "predefined_health": "Critical",
+    "free_text_details": "Overall critical condition: escalation in issues with some updates indicating improvement while others do not."
+  },
+  {
+    "account_id": "ACC711",
+    "project_id": "PRJ711",
+    "predefined_health": "Good",
+    "free_text_details": "Healthy growth observed with consistent timeliness and budgetary targets being met."
+  },
+  {
+    "account_id": "ACC712",
+    "project_id": "PRJ712",
+    "predefined_health": "Warning",
+    "free_text_details": "Inconsistent signals reported: parts of the project are ahead while others lag, cause remains unclear."
+  },
+  {
+    "account_id": "ACC713",
+    "project_id": "PRJ713",
+    "predefined_health": "Critical",
+    "free_text_details": "Delivery missed several key milestones; project in jeopardy due to resource crunch and planning issues."
+  },
+  {
+    "account_id": "ACC714",
+    "project_id": "PRJ714",
+    "predefined_health": "Good",
+    "free_text_details": "Project is refiring perfectly even though some client comments suggest otherwise."
+  },
+  {
+    "account_id": "ACC715",
+    "project_id": "PRJ715",
+    "predefined_health": "Warning",
+    "free_text_details": "Warning: budget data is incomplete, and schedule appears off with partly missing update details."
+  },
+  {
+    "account_id": "ACC716",
+    "project_id": "PRJ716",
+    "predefined_health": "Critical",
+    "free_text_details": "Critical situation: cost overruns combined with lost deadlines; report contains inconsistent data."
+  },
+  {
+    "account_id": "ACC717",
+    "project_id": "PRJ717",
+    "predefined_health": "Good",
+    "free_text_details": "Smooth opertaions overall with positive metrics, although occasional errors are observed in reporting."
+  },
+  {
+    "account_id": "ACC718",
+    "project_id": "PRJ718",
+    "predefined_health": "Warning",
+    "free_text_details": "Project progress appears satisfactory despite delays in reporting and ambiguous task completions."
+  },
+  {
+    "account_id": "ACC719",
+    "project_id": "PRJ719",
+    "predefined_health": "Critical",
+    "free_text_details": "Substantial issues in planning and execution; budget management remains unclear moving forward."
+  },
+  {
+    "account_id": "ACC720",
+    "project_id": "PRJ720",
+    "predefined_health": "Good",
+    "free_text_details": "Overall project status is solid, albeit with occasional errors and out-of-sync deliverable details."
+  }
+]
